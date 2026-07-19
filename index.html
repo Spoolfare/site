@@ -31,11 +31,59 @@
         @keyframes shine {
             100% { left: 125%; }
         }
-
+        @keyframes gradient-move {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 0.6; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.06); }
+        }
+        @keyframes bounce-soft {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-3deg) scale(1); }
+            50% { transform: rotate(3deg) scale(1.08); }
+        }
+        @keyframes badge-glow {
+            0%, 100% { box-shadow: 0 0 0px rgba(99,102,241,0.0); }
+            50% { box-shadow: 0 0 24px rgba(168,85,247,0.35); }
+        }
+        @keyframes underline-in {
+            from { transform: scaleX(0); }
+            to { transform: scaleX(1); }
+        }
+        @keyframes float-up {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes number-pop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+ 
         /* Classes d'animation */
         .animate-blob-1 { animation: slow-float-1 12s infinite ease-in-out; }
         .animate-blob-2 { animation: slow-float-2 15s infinite ease-in-out; }
-        
+        .animate-blob-3 { animation: slow-float-1 18s infinite ease-in-out reverse; }
+        .animate-pulse-soft { animation: pulse-soft 3.5s infinite ease-in-out; }
+        .animate-float { animation: float-up 5s infinite ease-in-out; }
+        .animate-spin-slow { animation: spin-slow 20s linear infinite; }
+ 
+        .gradient-text-animated {
+            background-size: 200% 200%;
+            animation: gradient-move 6s ease infinite;
+        }
+ 
         .btn-shine {
             position: relative;
             overflow: hidden;
@@ -48,7 +96,58 @@
             transform: rotate(30deg);
             animation: shine 4s infinite ease-in-out;
         }
-
+ 
+        /* Icônes qui rebondissent doucement au survol */
+        .group:hover .icon-bounce { animation: bounce-soft 0.9s ease-in-out infinite; }
+        .group:hover .icon-wiggle { animation: wiggle 0.6s ease-in-out infinite; }
+ 
+        /* Effet de lueur colorée sur les cartes au survol */
+        .card-glow {
+            position: relative;
+            transition: box-shadow 0.4s ease, transform 0.4s ease;
+        }
+        .card-glow::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            border-radius: inherit;
+            padding: 1px;
+            background: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+        .card-glow:hover::before { opacity: 1; }
+        .card-glow:hover { box-shadow: 0 20px 45px -10px rgba(99, 102, 241, 0.25); }
+ 
+        /* Nombre qui "pop" au survol */
+        .group:hover .number-pop { animation: number-pop 0.5s ease-in-out; }
+ 
+        /* Soulignement animé pour la navigation */
+        .nav-underline {
+            position: relative;
+        }
+        .nav-underline::after {
+            content: '';
+            position: absolute;
+            left: 0; bottom: -4px;
+            width: 100%; height: 2px;
+            background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+        .nav-underline:hover::after { transform: scaleX(1); }
+ 
+        /* Fond dégradé animé pour la section contact */
+        .animated-bg {
+            background-size: 200% 200%;
+            animation: gradient-move 10s ease infinite;
+        }
+ 
         /* Style de base pour l'apparition au scroll */
         .reveal {
             opacity: 0;
@@ -79,7 +178,7 @@
         });
     "
 >
-
+ 
     <div 
         class="fixed inset-0 bg-slate-950 z-[100] flex flex-col items-center justify-center transition-all duration-700 ease-in-out pointer-events-none"
         :class="siteLoaded ? 'opacity-0 -translate-y-full' : 'opacity-100 translate-y-0'"
@@ -99,11 +198,13 @@
             }
         </style>
     </div>
-
-    <div class="absolute top-[-5%] left-[-5%] w-[600px] h-[600px] bg-gradient-to-tr from-indigo-200/40 via-purple-200/30 to-pink-200/20 rounded-full blur-[120px] animate-blob-1 pointer-events-none z-0"></div>
-    <div class="absolute top-[1000px] right-[-10%] w-[700px] h-[700px] bg-gradient-to-br from-blue-200/30 via-indigo-100/40 to-violet-200/30 rounded-full blur-[140px] animate-blob-2 pointer-events-none z-0"></div>
-    <div class="absolute bottom-[400px] left-[-5%] w-[500px] h-[500px] bg-gradient-to-tr from-purple-200/40 to-pink-200/30 rounded-full blur-[120px] animate-blob-1 pointer-events-none z-0"></div>
-
+ 
+    <div class="absolute top-[-5%] left-[-5%] w-[600px] h-[600px] bg-gradient-to-tr from-indigo-300/50 via-purple-300/40 to-pink-300/30 rounded-full blur-[120px] animate-blob-1 pointer-events-none z-0"></div>
+    <div class="absolute top-[1000px] right-[-10%] w-[700px] h-[700px] bg-gradient-to-br from-blue-300/40 via-indigo-200/50 to-violet-300/40 rounded-full blur-[140px] animate-blob-2 pointer-events-none z-0"></div>
+    <div class="absolute bottom-[400px] left-[-5%] w-[500px] h-[500px] bg-gradient-to-tr from-purple-300/50 to-pink-300/40 rounded-full blur-[120px] animate-blob-1 pointer-events-none z-0"></div>
+    <div class="absolute top-[2200px] left-[10%] w-[450px] h-[450px] bg-gradient-to-tr from-amber-200/40 via-pink-200/40 to-purple-300/30 rounded-full blur-[130px] animate-blob-3 pointer-events-none z-0"></div>
+    <div class="absolute bottom-[100px] right-[5%] w-[400px] h-[400px] bg-gradient-to-br from-cyan-200/40 via-indigo-200/40 to-purple-200/30 rounded-full blur-[110px] animate-blob-2 pointer-events-none z-0"></div>
+ 
     <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-lg shadow-md transition-all duration-700 delay-300 transform" :class="siteLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4'" x-data="{ mobileMenuOpen: false }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-20 items-center">
@@ -114,17 +215,17 @@
                 </div>
                 
                 <nav class="hidden md:flex space-x-8 items-center">
-                    <a href="#" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Accueil</a>
-                    <a href="#avantages" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Avantages</a>
-                    <a href="#services" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Tarifs</a>
-                    <a href="#processus" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Processus</a>
-                    <a href="#a-propos" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">À Propos</a>
-                    <a href="#faq" class="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">FAQ</a>
+                    <a href="#" class="nav-underline text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Accueil</a>
+                    <a href="#avantages" class="nav-underline text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Avantages</a>
+                    <a href="#services" class="nav-underline text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Tarifs</a>
+                    <a href="#processus" class="nav-underline text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">Processus</a>
+                    <a href="#a-propos" class="nav-underline text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">À Propos</a>
+                    <a href="#faq" class="nav-underline text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors">FAQ</a>
                     <a href="#contact" class="btn-shine inline-flex items-center justify-center px-5 py-2.5 border border-transparent text-sm font-bold rounded-xl text-white bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:brightness-110 transition-all shadow-lg shadow-indigo-600/20 transform hover:scale-105">
                         Demander un devis
                     </a>
                 </nav>
-
+ 
                 <div class="md:hidden">
                     <button @click="mobileMenuOpen = !mobileMenuOpen" class="text-slate-600 hover:text-indigo-600 focus:outline-none transition-colors duration-200">
                         <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -134,9 +235,9 @@
                 </div>
             </div>
         </div>
-
+ 
         <div class="h-[2px] w-full bg-gradient-to-r from-indigo-500/30 via-purple-500/30 to-pink-500/30"></div>
-
+ 
         <div x-show="mobileMenuOpen" x-transition class="md:hidden bg-white px-4 pt-2 pb-4 space-y-1 shadow-inner">
             <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600 transition-colors" @click="mobileMenuOpen = false">Accueil</a>
             <a href="#avantages" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600 transition-colors" @click="mobileMenuOpen = false">Avantages</a>
@@ -147,25 +248,25 @@
             <a href="#contact" class="block w-full text-center px-4 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold rounded-xl mt-4 hover:brightness-110 shadow-md transition-all" @click="mobileMenuOpen = false">Demander un devis gratuit</a>
         </div>
     </header>
-
+ 
     <section class="relative py-24 lg:py-36 flex items-center justify-center text-center z-10 overflow-hidden">
         <div class="absolute inset-0 opacity-[0.05] pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22 viewBox=%220 0 300 300%22%3E%3Ctext x=%2210%22 y=%2240%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2230%22 fill=%22%234f46e5%22 transform=%22rotate(-15 60 30)%22%3EVoctra%3C/text%3E%3Ctext x=%22160%22 y=%2230%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2222%22 fill=%22%23a855f7%22 transform=%22rotate(20 200 20)%22%3EVoctra%3C/text%3E%3Ctext x=%2220%22 y=%22140%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2238%22 fill=%22%23ec4899%22 transform=%22rotate(35 70 130)%22%3EVoctra%3C/text%3E%3Ctext x=%22170%22 y=%22170%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2226%22 fill=%22%234f46e5%22 transform=%22rotate(-40 210 160)%22%3EVoctra%3C/text%3E%3Ctext x=%2280%22 y=%22240%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2232%22 fill=%22%23a855f7%22 transform=%22rotate(60 130 230)%22%3EVoctra%3C/text%3E%3Ctext x=%22-20%22 y=%22280%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2224%22 fill=%22%23ec4899%22 transform=%22rotate(-70 20 270)%22%3EVoctra%3C/text%3E%3Ctext x=%22220%22 y=%22270%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2228%22 fill=%22%234f46e5%22 transform=%22rotate(90 250 260)%22%3EVoctra%3C/text%3E%3Ctext x=%22230%22 y=%22120%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2220%22 fill=%22%23ec4899%22 transform=%22rotate(15 270 110)%22%3EVoctra%3C/text%3E%3C/svg%3E'); background-size: 300px 300px; background-repeat: repeat;"></div>
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
             <div class="transition-all duration-1000 transform" :class="heroAnimated ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'">
-                <span class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 mb-6 border border-indigo-100 backdrop-blur-sm transition-transform duration-300 hover:scale-105">
+                <span class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-50 via-purple-50 to-pink-50 text-indigo-700 mb-6 border border-indigo-100 backdrop-blur-sm transition-transform duration-300 hover:scale-105 animate-pulse-soft">
                     🤝 Votre présence en ligne au juste prix, en toute confiance
                 </span>
             </div>
-
+ 
             <h1 class="text-4xl font-black tracking-tight text-slate-900 sm:text-5xl md:text-6xl leading-tight transition-all duration-1000 delay-150 transform" :class="heroAnimated ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'">
-                Propulsez votre entreprise avec un site web <span class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 bg-clip-text text-transparent">sur-mesure</span>.
+                Propulsez votre entreprise avec un site web <span class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 bg-clip-text text-transparent gradient-text-animated">sur-mesure</span>.
             </h1>
-
+ 
             <p class="mt-6 text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed transition-all duration-1000 delay-300 transform" :class="heroAnimated ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'">
                 Nous concevons des sites professionnels, captivants, ultra-rapides et entièrement optimisés pour le référencement. Obtenez un outil de travail performant adapté à votre budget.
             </p>
-
+ 
             <div class="mt-10 flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4 transition-all duration-1000 delay-450 transform" :class="heroAnimated ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'">
                 <a href="#contact" class="btn-shine w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 border border-transparent text-base font-bold rounded-xl text-white bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:brightness-110 shadow-xl shadow-indigo-600/20 transition-all transform hover:-translate-y-1">
                     Demander mon devis gratuit
@@ -174,22 +275,22 @@
                     Voir nos tarifs
                 </a>
             </div>
-
+ 
         </div>
     </section>
-
+ 
     <section id="avantages" class="py-20 relative z-10" x-data="{ shown: false }" x-intersect.once="shown = true">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16 reveal" :class="{ 'active': shown }">
                 <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Pourquoi travailler avec nous ?</h2>
                 <p class="mt-4 text-lg text-slate-600">Bien plus qu'un simple prestataire, nous créons une expérience unique pour vous et vos clients.</p>
             </div>
-
+ 
             <div class="grid gap-8 md:grid-cols-3">
-                <div class="p-8 rounded-2xl bg-white border border-slate-100 shadow-xl shadow-slate-100/50 group transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/60 reveal" :class="{ 'active': shown }" style="transition-delay: 100ms;">
+                <div class="p-8 rounded-2xl bg-white border border-slate-100 shadow-xl shadow-slate-100/50 group card-glow transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/60 reveal" :class="{ 'active': shown }" style="transition-delay: 100ms;">
                     <div class="flex flex-col h-full justify-between">
                         <div>
-                            <div class="w-12 h-12 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 font-bold mb-6 text-xl group-hover:scale-110 transition-transform shadow-inner">🎯</div>
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-100 to-indigo-50 flex items-center justify-center text-indigo-600 font-bold mb-6 text-xl group-hover:scale-110 transition-transform shadow-inner icon-bounce">🎯</div>
                             <h3 class="text-xl font-bold text-slate-900 mb-3">SEO & Visibilité intégrés</h3>
                             <p class="text-slate-600 text-sm leading-relaxed">
                                 Un beau site ne sert à rien si personne ne le trouve. Nous intégrons les meilleures pratiques de référencement naturel dès la conception pour vous aider à monter sur Google.
@@ -197,11 +298,11 @@
                         </div>
                     </div>
                 </div>
-
-                <div class="p-8 rounded-2xl bg-white border border-slate-100 shadow-xl shadow-slate-100/50 group transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/60 reveal" :class="{ 'active': shown }" style="transition-delay: 250ms;">
+ 
+                <div class="p-8 rounded-2xl bg-white border border-slate-100 shadow-xl shadow-slate-100/50 group card-glow transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/60 reveal" :class="{ 'active': shown }" style="transition-delay: 250ms;">
                     <div class="flex flex-col h-full justify-between">
                         <div>
-                            <div class="w-12 h-12 rounded-xl bg-purple-50 flex items-center justify-center text-purple-600 font-bold mb-6 text-xl group-hover:scale-110 transition-transform shadow-inner">⚡</div>
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-100 to-purple-50 flex items-center justify-center text-purple-600 font-bold mb-6 text-xl group-hover:scale-110 transition-transform shadow-inner icon-wiggle">⚡</div>
                             <h3 class="text-xl font-bold text-slate-900 mb-3">Vitesse & Performance</h3>
                             <p class="text-slate-600 text-sm leading-relaxed">
                                 Nos codes sont optimisés pour charger en un clin d'œil. C'est idéal pour réduire le taux de rebond de vos visiteurs et maximiser l'expérience utilisateur sur mobile.
@@ -209,11 +310,11 @@
                         </div>
                     </div>
                 </div>
-
-                <div class="p-8 rounded-2xl bg-white border border-slate-100 shadow-xl shadow-slate-100/50 group transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/60 reveal" :class="{ 'active': shown }" style="transition-delay: 400ms;">
+ 
+                <div class="p-8 rounded-2xl bg-white border border-slate-100 shadow-xl shadow-slate-100/50 group card-glow transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/60 reveal" :class="{ 'active': shown }" style="transition-delay: 400ms;">
                     <div class="flex flex-col h-full justify-between">
                         <div>
-                            <div class="w-12 h-12 rounded-xl bg-pink-50 flex items-center justify-center text-pink-600 font-bold mb-6 text-xl group-hover:scale-110 transition-transform shadow-inner">🤝</div>
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-pink-100 to-pink-50 flex items-center justify-center text-pink-600 font-bold mb-6 text-xl group-hover:scale-110 transition-transform shadow-inner icon-bounce">🤝</div>
                             <h3 class="text-xl font-bold text-slate-900 mb-3">100% Propriétaire</h3>
                             <p class="text-slate-600 text-sm leading-relaxed">
                                 Pas de frais cachés, pas d'abonnement captif mensuel obligatoire. Une fois le projet livré et finalisé, le site vous appartient entièrement. Vous gardez le contrôle total.
@@ -224,16 +325,16 @@
             </div>
         </div>
     </section>
-
+ 
     <section id="services" class="py-24 bg-slate-50/70 border-y border-slate-100 relative z-10" x-data="{ shown: false }" x-intersect.once="shown = true">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto reveal" :class="{ 'active': shown }">
                 <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Des offres claires et accessibles</h2>
                 <p class="mt-4 text-lg text-slate-600">La qualité professionnelle enfin accessible aux indépendants.</p>
             </div>
-
+ 
             <div class="mt-16 grid gap-8 lg:grid-cols-4 lg:gap-x-5 items-stretch">
-                <div class="bg-white rounded-3xl border border-slate-100 p-6 shadow-xl shadow-slate-200/40 transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/70 reveal" :class="{ 'active': shown }" style="transition-delay: 100ms;">
+                <div class="bg-white rounded-3xl border border-slate-100 p-6 shadow-xl shadow-slate-200/40 card-glow transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/70 reveal" :class="{ 'active': shown }" style="transition-delay: 100ms;">
                     <div class="flex flex-col justify-between h-full w-full">
                         <div>
                             <h3 class="text-xl font-bold text-slate-900">Offre Débutant</h3>
@@ -248,9 +349,9 @@
                         <a href="#contact" class="mt-8 block w-full text-center px-4 py-3 border border-indigo-200 text-sm font-bold rounded-xl text-indigo-600 bg-indigo-50/50 hover:bg-indigo-600 hover:text-white transition-all shadow-sm">Choisir cette offre</a>
                     </div>
                 </div>
-
-                <div class="bg-gradient-to-b from-white to-indigo-50/10 rounded-3xl border-2 border-indigo-600 p-6 relative shadow-2xl shadow-indigo-600/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-indigo-600/20 reveal" :class="{ 'active': shown }" style="transition-delay: 200ms;">
-                    <span class="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-[10px] font-extrabold uppercase px-3 py-1 rounded-full tracking-wider whitespace-nowrap shadow-md z-20">Le plus demandé</span>
+ 
+                <div class="bg-gradient-to-b from-white to-indigo-50/20 rounded-3xl border-2 border-indigo-600 p-6 relative shadow-2xl shadow-indigo-600/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-indigo-600/20 reveal" :class="{ 'active': shown }" style="transition-delay: 200ms; animation: badge-glow 3s ease-in-out infinite;">
+                    <span class="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-[10px] font-extrabold uppercase px-3 py-1 rounded-full tracking-wider whitespace-nowrap shadow-md z-20 gradient-text-animated">Le plus demandé</span>
                     <div class="flex flex-col justify-between h-full w-full">
                         <div>
                             <h3 class="text-xl font-bold text-slate-900 flex items-center justify-between">Offre Professionnelle ✨</h3>
@@ -265,8 +366,8 @@
                         <a href="#contact" class="btn-shine mt-8 block w-full text-center px-4 py-3 text-sm font-bold rounded-xl text-white bg-gradient-to-r from-indigo-600 to-purple-600 hover:brightness-110 shadow-md transition-all">Choisir cette offre</a>
                     </div>
                 </div>
-
-                <div class="bg-white rounded-3xl border border-slate-100 p-6 shadow-xl shadow-slate-200/40 transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/70 reveal" :class="{ 'active': shown }" style="transition-delay: 300ms;">
+ 
+                <div class="bg-white rounded-3xl border border-slate-100 p-6 shadow-xl shadow-slate-200/40 card-glow transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/70 reveal" :class="{ 'active': shown }" style="transition-delay: 300ms;">
                     <div class="flex flex-col justify-between h-full w-full">
                         <div>
                             <h3 class="text-xl font-bold text-slate-900">Refonte & Sur-Mesure</h3>
@@ -281,8 +382,8 @@
                         <a href="#contact" class="mt-8 block w-full text-center px-4 py-3 border border-purple-200 text-sm font-bold rounded-xl text-purple-600 bg-purple-50/50 hover:bg-purple-600 hover:text-white transition-all shadow-sm">Nous contacter</a>
                     </div>
                 </div>
-
-                <div class="bg-white rounded-3xl border border-slate-100 p-6 shadow-xl shadow-slate-200/40 transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/70 reveal" :class="{ 'active': shown }" style="transition-delay: 400ms;">
+ 
+                <div class="bg-white rounded-3xl border border-slate-100 p-6 shadow-xl shadow-slate-200/40 card-glow transition-all duration-300 hover:-translate-y-1 hover:shadow-slate-200/70 reveal" :class="{ 'active': shown }" style="transition-delay: 400ms;">
                     <div class="flex flex-col justify-between h-full w-full">
                         <div>
                             <h3 class="text-xl font-bold text-slate-900">Maintenance</h3>
@@ -300,39 +401,39 @@
             </div>
         </div>
     </section>
-
+ 
     <section id="processus" class="py-20 relative z-10" x-data="{ shown: false }" x-intersect.once="shown = true">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto reveal" :class="{ 'active': shown }">
                 <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Un site clé en main en 4 étapes</h2>
                 <p class="mt-4 text-lg text-slate-600">Une méthodologie simple et transparente pour donner vie à votre projet sans surprise.</p>
             </div>
-
+ 
             <div class="mt-16 grid gap-8 md:grid-cols-4">
-                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 transition-transform duration-300 hover:scale-105 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 100ms;">
-                    <div class="text-4xl font-black bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2">01</div>
+                <div class="p-6 bg-gradient-to-br from-slate-50 to-white rounded-2xl border border-slate-100 group transition-all duration-300 hover:scale-105 hover:shadow-lg hover:border-indigo-100 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 100ms;">
+                    <div class="text-4xl font-black bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2 number-pop">01</div>
                     <h3 class="text-lg font-bold text-slate-900 mb-1">Brief & Échanges</h3>
                     <p class="text-slate-600 text-sm">Nous étudions ensemble votre projet, vos objectifs et vos préférences de style.</p>
                 </div>
-                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 transition-transform duration-300 hover:scale-105 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 200ms;">
-                    <div class="text-4xl font-black bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent mb-2">02</div>
+                <div class="p-6 bg-gradient-to-br from-slate-50 to-white rounded-2xl border border-slate-100 group transition-all duration-300 hover:scale-105 hover:shadow-lg hover:border-indigo-100 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 200ms;">
+                    <div class="text-4xl font-black bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent mb-2 number-pop">02</div>
                     <h3 class="text-lg font-bold text-slate-900 mb-1">Proposition & Maquette</h3>
                     <p class="text-slate-600 text-sm">Nous concevons la structure visuelle de votre site pour validation avant développement.</p>
                 </div>
-                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 transition-transform duration-300 hover:scale-105 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 300ms;">
-                    <div class="text-4xl font-black bg-gradient-to-r from-pink-600 to-indigo-600 bg-clip-text text-transparent mb-2">03</div>
+                <div class="p-6 bg-gradient-to-br from-slate-50 to-white rounded-2xl border border-slate-100 group transition-all duration-300 hover:scale-105 hover:shadow-lg hover:border-indigo-100 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 300ms;">
+                    <div class="text-4xl font-black bg-gradient-to-r from-pink-600 to-indigo-600 bg-clip-text text-transparent mb-2 number-pop">03</div>
                     <h3 class="text-lg font-bold text-slate-900 mb-1">Création & Code</h3>
                     <p class="text-slate-600 text-sm">Nous programmons votre site de manière optimisée pour toute plateforme.</p>
                 </div>
-                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 transition-transform duration-300 hover:scale-105 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 400ms;">
-                    <div class="text-4xl font-black bg-gradient-to-r from-indigo-600 to-pink-600 bg-clip-text text-transparent mb-2">04</div>
+                <div class="p-6 bg-gradient-to-br from-slate-50 to-white rounded-2xl border border-slate-100 group transition-all duration-300 hover:scale-105 hover:shadow-lg hover:border-indigo-100 shadow-sm reveal" :class="{ 'active': shown }" style="transition-delay: 400ms;">
+                    <div class="text-4xl font-black bg-gradient-to-r from-indigo-600 to-pink-600 bg-clip-text text-transparent mb-2 number-pop">04</div>
                     <h3 class="text-lg font-bold text-slate-900 mb-1">Mise en ligne</h3>
                     <p class="text-slate-600 text-sm">Nous raccordons votre nom de domaine, assurons les tests de sécurité et publions le site.</p>
                 </div>
             </div>
         </div>
     </section>
-
+ 
     <section id="a-propos" class="py-20 relative overflow-hidden z-10" x-data="{ shown: false }" x-intersect.once="shown = true">
     <div class="absolute inset-0 opacity-[0.035] pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Ctext x=%2210%22 y=%2270%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2260%22 fill=%22%23a855f7%22%3EV%3C/text%3E%3C/svg%3E'); background-size: 120px 120px; background-repeat: repeat;"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -352,13 +453,13 @@
                 </p>
                 
                 <div class="mt-8 flex items-center space-x-8">
-                    <div class="flex flex-col">
-                        <span class="text-3xl font-black text-indigo-600">97%</span>
+                    <div class="flex flex-col group cursor-default">
+                        <span class="text-3xl font-black text-indigo-600 number-pop">97%</span>
                         <span class="text-sm font-semibold text-slate-500">des clients cherchent en ligne</span>
                     </div>
-                    <div class="w-px h-12 bg-slate-200"></div>
-                    <div class="flex flex-col">
-                        <span class="text-3xl font-black text-purple-600">0€</span>
+                    <div class="w-px h-12 bg-gradient-to-b from-indigo-200 via-purple-200 to-pink-200"></div>
+                    <div class="flex flex-col group cursor-default">
+                        <span class="text-3xl font-black text-purple-600 number-pop">0€</span>
                         <span class="text-sm font-semibold text-slate-500">Frais cachés</span>
                     </div>
                 </div>
@@ -372,10 +473,10 @@
                         <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0zM2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
                     </svg>
                     
-                    <div class="absolute top-1/4 left-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 shadow-xl transform -rotate-6 animate-blob-1">
+                    <div class="absolute top-1/4 left-8 bg-gradient-to-br from-white/15 to-indigo-300/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 shadow-xl transform -rotate-6 animate-float">
                         <div class="text-white text-xs font-bold">"Où sont-ils ?"</div>
                     </div>
-                    <div class="absolute bottom-1/4 right-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 shadow-xl transform rotate-6 animate-blob-2">
+                    <div class="absolute bottom-1/4 right-8 bg-gradient-to-br from-white/15 to-pink-300/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 shadow-xl transform rotate-6 animate-float" style="animation-delay: 1.5s;">
                         <div class="text-white text-xs font-bold">"Ah, les voilà !"</div>
                     </div>
                     </div>
@@ -383,7 +484,7 @@
             </div>
         </div>
     </section>
-
+ 
     <section id="garanties" class="py-20 relative overflow-hidden z-10" x-data="{ lobbyistsShown: false }" x-intersect.once="lobbyistsShown = true">
         <div class="absolute inset-0 bg-slate-50 border-y border-slate-100 backdrop-blur-md"></div>
         <div class="absolute inset-0 opacity-[0.04] pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Ctext x=%2210%22 y=%2270%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2260%22 fill=%22%234f46e5%22%3EV%3C/text%3E%3C/svg%3E'); background-size: 120px 120px; background-repeat: repeat;"></div>
@@ -401,8 +502,8 @@
                     </p>
                 </div>
                 <div class="mt-12 lg:mt-0 grid gap-6 sm:grid-cols-2">
-                    <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-xl shadow-slate-200/50 transition-transform duration-300 hover:scale-102 reveal" :class="{ 'active': lobbyistsShown }" style="transition-delay: 200ms;">
-                        <div class="w-10 h-10 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 mb-4 shadow-inner">
+                    <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-xl shadow-slate-200/50 group card-glow transition-all duration-300 hover:scale-[1.02] reveal" :class="{ 'active': lobbyistsShown }" style="transition-delay: 200ms;">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-100 to-indigo-50 flex items-center justify-center text-indigo-600 mb-4 shadow-inner icon-bounce">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                         </div>
                         <h3 class="text-lg font-bold text-slate-900 mb-1">Délais de livraison</h3>
@@ -410,8 +511,8 @@
                             Comptez <strong>7 jours</strong> pour un Site Vitrine et <strong>15 jours</strong> pour une Boutique en Ligne après validation.
                         </p>
                     </div>
-                    <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-xl shadow-slate-200/50 transition-transform duration-300 hover:scale-102 reveal" :class="{ 'active': lobbyistsShown }" style="transition-delay: 350ms;">
-                        <div class="w-10 h-10 rounded-xl bg-purple-50 flex items-center justify-center text-purple-600 mb-4 shadow-inner">
+                    <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-xl shadow-slate-200/50 group card-glow transition-all duration-300 hover:scale-[1.02] reveal" :class="{ 'active': lobbyistsShown }" style="transition-delay: 350ms;">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-100 to-purple-50 flex items-center justify-center text-purple-600 mb-4 shadow-inner icon-wiggle">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                         </div>
                         <h3 class="text-lg font-bold text-slate-900 mb-1">Satisfait ou Remboursé</h3>
@@ -423,17 +524,17 @@
             </div>
         </div>
     </section>
-
+ 
     <section id="faq" class="py-24 bg-white relative z-10" x-data="{ activeSection: 1 }">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Questions Fréquentes</h2>
             <p class="mt-4 text-lg text-slate-600">Pourquoi choisir notre accompagnement sur le long terme ?</p>
         </div>
-
+ 
         <div class="space-y-4">
             <div class="border border-slate-200 rounded-xl overflow-hidden">
-                <button @click="activeSection = activeSection === 1 ? null : 1" class="w-full flex items-center justify-between p-4 bg-slate-50 text-left font-bold text-slate-900 hover:bg-slate-100 transition-colors">
+                <button @click="activeSection = activeSection === 1 ? null : 1" class="w-full flex items-center justify-between p-4 bg-slate-50 text-left font-bold text-slate-900 hover:bg-indigo-50 transition-colors">
                     <span>Pourquoi souscrire à votre offre de maintenance dès la création ?</span>
                     <svg class="w-4 h-4 transform transition-transform duration-200" :class="activeSection === 1 ? 'rotate-180' : ''" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
                 </button>
@@ -441,9 +542,9 @@
                     Souscrire dès le départ, c'est l'assurance d'une tranquillité totale. Nous gérons pour vous l'hébergement et la sécurité technique, vous permettant de vous concentrer uniquement sur votre cœur de métier sans vous soucier des mises à jour ou des risques de piratage.
                 </div>
             </div>
-
+ 
             <div class="border border-slate-200 rounded-xl overflow-hidden">
-                <button @click="activeSection = activeSection === 2 ? null : 2" class="w-full flex items-center justify-between p-4 bg-slate-50 text-left font-bold text-slate-900 hover:bg-slate-100 transition-colors">
+                <button @click="activeSection = activeSection === 2 ? null : 2" class="w-full flex items-center justify-between p-4 bg-slate-50 text-left font-bold text-slate-900 hover:bg-purple-50 transition-colors">
                     <span>Pourquoi votre hébergement est-il plus avantageux qu'une solution externe ?</span>
                     <svg class="w-4 h-4 transform transition-transform duration-200" :class="activeSection === 2 ? 'rotate-180' : ''" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
                 </button>
@@ -451,9 +552,9 @@
                     Notre hébergement est optimisé spécifiquement pour les sites que nous concevons. Cela garantit une rapidité de chargement supérieure, une meilleure stabilité et surtout une réactivité immédiate de notre équipe en cas d'anomalie, chose quasi impossible avec un hébergeur mutualisé classique.
                 </div>
             </div>
-
+ 
             <div class="border border-slate-200 rounded-xl overflow-hidden">
-                <button @click="activeSection = activeSection === 3 ? null : 3" class="w-full flex items-center justify-between p-4 bg-slate-50 text-left font-bold text-slate-900 hover:bg-slate-100 transition-colors">
+                <button @click="activeSection = activeSection === 3 ? null : 3" class="w-full flex items-center justify-between p-4 bg-slate-50 text-left font-bold text-slate-900 hover:bg-pink-50 transition-colors">
                     <span>Quels risques j'encours si je ne prends pas votre maintenance ?</span>
                     <svg class="w-4 h-4 transform transition-transform duration-200" :class="activeSection === 3 ? 'rotate-180' : ''" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
                 </button>
@@ -464,22 +565,23 @@
         </div>
     </div>
     </section>
-    <section id="contact" class="py-24 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 relative z-10 overflow-hidden" x-data="{ shown: false }" x-intersect.once="shown = true">
+    <section id="contact" class="py-24 bg-gradient-to-br from-slate-900 via-indigo-950 to-purple-950 relative z-10 overflow-hidden animated-bg" style="background-size: 200% 200%;" x-data="{ shown: false }" x-intersect.once="shown = true">
         <div class="absolute inset-0 opacity-[0.05] pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Ctext x=%2210%22 y=%2270%22 font-family=%22Arial, sans-serif%22 font-weight=%22900%22 font-size=%2260%22 fill=%22%23ffffff%22%3EV%3C/text%3E%3C/svg%3E'); background-size: 120px 120px; background-repeat: repeat;"></div>
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal relative z-10" :class="{ 'active': shown }">
             <div class="bg-white/5 rounded-3xl p-8 sm:p-12 shadow-2xl backdrop-blur-md relative overflow-hidden border border-white/10">
-                <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none animate-blob-1"></div>
+                <div class="absolute -top-40 -right-40 w-80 h-80 bg-pink-500/10 rounded-full blur-3xl pointer-events-none animate-blob-2"></div>
                 
                 <div class="relative z-10">
                     <div class="text-center max-w-2xl mx-auto mb-10">
                         <h2 class="text-3xl font-black text-white sm:text-4xl">Demandez votre devis gratuit</h2>
                         <p class="mt-3 text-slate-300">Décrivez brièvement votre besoin. Notre équipe vous répond sous 24h.</p>
                     </div>
-
+ 
                     <div id="successMessage" class="hidden mb-6 p-4 rounded-xl bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-sm text-center font-medium">
                         🎉 Votre demande de devis a bien été transmise. Nous vous recontactons sous 24 heures.
                     </div>
-
+ 
                     <form id="leadForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
                         <input type="hidden" name="access_key" value="b8a75303-1cb1-472e-9aaa-aedb942d69d3">
                         <input type="hidden" name="subject" value="Nouvelle demande de devis - Voctra">
@@ -494,7 +596,7 @@
                                 <input type="text" id="company" name="company" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-400 focus:bg-slate-900/40 transition-all placeholder-slate-500 text-sm shadow-inner" placeholder="Ex: Boulangerie Laurent">
                             </div>
                         </div>
-
+ 
                         <div class="grid gap-6 sm:grid-cols-2">
                             <div>
                                 <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Adresse Email *</label>
@@ -505,7 +607,7 @@
                                 <input type="tel" id="phone" name="phone" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-400 focus:bg-slate-900/40 transition-all placeholder-slate-500 text-sm shadow-inner" placeholder="Ex: 06 00 00 00 00">
                             </div>
                         </div>
-
+ 
                         <div class="grid gap-6 sm:grid-cols-2">
                             <div>
                                 <label for="projectType" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Type de projet *</label>
@@ -529,12 +631,12 @@
                                 </select>
                             </div>
                         </div>
-
+ 
                         <div>
                             <label for="description" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Vos besoins *</label>
                             <textarea id="description" name="message" rows="4" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-400 focus:bg-slate-900/40 transition-all placeholder-slate-500 text-sm shadow-inner" placeholder="Nombre de pages, site existant, objectifs..."></textarea>
                         </div>
-
+ 
                         <div class="pt-4">
                             <button type="submit" class="btn-shine w-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white font-bold py-4 px-6 rounded-xl shadow-lg shadow-indigo-500/20 hover:brightness-110 transition-all text-base cursor-pointer transform hover:scale-[1.01]">
                                 Envoyer ma demande de devis
@@ -545,8 +647,9 @@
             </div>
         </div>
     </section>
-
+ 
     <footer class="bg-slate-950 text-slate-400 py-12 relative z-10 border-t border-white/5">
+        <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 gradient-text-animated"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-8 md:grid-cols-3">
             <div>
                 <span class="text-xl font-black tracking-tight text-white">Voct<span class="text-indigo-400">ra</span></span>
@@ -574,7 +677,7 @@
             </div>
         </div>
     </footer>
-
+ 
     <div 
         x-show="legalModalOpen" 
         class="fixed inset-0 z-50 overflow-y-auto flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-md"
@@ -622,7 +725,7 @@
                         <p class="leading-relaxed">L'ensemble de ce site, y compris les textes, logos, graphismes, images et animations, relève de la législation française et internationale sur le droit d'auteur et la propriété intellectuelle. Tous les droits de reproduction sont réservés. Toute reproduction, représentation, modification ou adaptation totale ou partielle des éléments du site sans accord écrit préalable est strictement interdite.</p>
                     </div>
                 </div>
-
+ 
                 <div class="border border-slate-100 rounded-xl overflow-hidden shadow-sm">
                     <button 
                         @click="activeSection = activeSection === 3 ? null : 3" 
@@ -636,7 +739,7 @@
                         <p class="leading-relaxed">Ces données ne sont jamais cédées ou vendues à des tiers. Vous disposez d'un droit d'accès, de rectification, de portabilité et de suppression des données vous concernant en vous adressant directement à : <strong><a href="mailto:voctra@outlook.com" class="text-indigo-600 hover:underline">voctra@outlook.com</a></strong>.</p>
                     </div>
                 </div>
-
+ 
                 <div class="border border-slate-100 rounded-xl overflow-hidden shadow-sm">
                     <button 
                         @click="activeSection = activeSection === 4 ? null : 4" 
@@ -649,34 +752,34 @@
                         <p class="leading-relaxed">Ce site utilise des cookies techniques légers indispensables à votre confort de navigation et à la mémorisation de vos préférences. L'éditeur du site met tout en œuvre pour offrir des informations vérifiées mais ne saurait être tenu pour responsable des omissions, des inexactitudes ou des carences dans la mise à jour.</p>
                     </div>
                 </div>
-
+ 
             </div>
         </div>
     </div>
-
+ 
     <script>
         // Envoi du formulaire vers Web3Forms (AJAX)
         document.getElementById('leadForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-
+ 
             const form = this;
             const submitBtn = form.querySelector('button[type="submit"]');
             const successMsg = document.getElementById('successMessage');
-
+ 
             // Désactiver le bouton pendant l'envoi
             submitBtn.disabled = true;
             submitBtn.textContent = 'Envoi en cours...';
-
+ 
             const formData = new FormData(form);
-
+ 
             try {
                 const response = await fetch('https://api.web3forms.com/submit', {
                     method: 'POST',
                     body: formData
                 });
-
+ 
                 const data = await response.json();
-
+ 
                 if (data.success) {
                     successMsg.classList.remove('hidden');
                     form.reset();
