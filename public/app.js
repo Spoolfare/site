@@ -75,3 +75,28 @@ document.querySelectorAll('input[data-photos]').forEach(input => {
   input.form.addEventListener('submit', () => { setTimeout(() => { bouton.disabled = true; bouton.textContent = t('Envoi…'); }); });
   addEventListener('pageshow', () => { bouton.disabled = false; bouton.textContent = texte; });
 });
+
+// Formulaires en étapes : une étape à la fois, Entrée pour continuer. Avec data-direct, toucher une réponse suffit.
+document.querySelectorAll('form[data-etapes]').forEach(f => {
+  const pas = [...f.querySelectorAll('[data-etape]')], barre = f.querySelectorAll('.progres li'), direct = 'direct' in f.dataset;
+  const retour = f.querySelector('[data-retour]'), suite = f.querySelector('[data-suite]'), montre = f.parentElement.querySelector('[data-guide]');
+  let i = Math.max(0, pas.findIndex(p => 'ici' in p.dataset)), attente = 0, pointeur = false;
+  const montrer = (n, bouge = true) => {
+    clearTimeout(attente); f.classList.toggle('arriere', n < i); i = n;
+    pas.forEach((p, j) => p.toggleAttribute('data-ici', j === i)); barre.forEach((b, j) => b.classList.toggle('fait', j <= i));
+    f.classList.toggle('fin', i === pas.length - 1); retour.hidden = !i; suite.hidden = i === pas.length - 1;
+    if (bouge) { pas[i].querySelector('[data-titre]').focus({ preventScroll: true }); if (f.getBoundingClientRect().top < 0) f.scrollIntoView(); }
+  };
+  const avancer = () => {
+    clearTimeout(attente);
+    if (![...pas[i].querySelectorAll('input,select,textarea')].every(x => x.reportValidity())) return;
+    i === pas.length - 1 || (direct && f.checkValidity()) ? f.requestSubmit() : montrer(i + 1);
+  };
+  const habiller = () => { if (montre) montre.dataset.guide = JSON.stringify(Object.assign(JSON.parse(montre.dataset.depart), ...[...f.querySelectorAll('[data-effet]:checked')].map(x => JSON.parse(x.dataset.effet)))); };
+  suite.addEventListener('click', avancer); retour.addEventListener('click', () => montrer(i - 1));
+  f.addEventListener('change', habiller); addEventListener('pageshow', habiller);
+  f.addEventListener('pointerdown', () => { pointeur = true; clearTimeout(attente); });
+  f.addEventListener('keydown', e => { pointeur = false; if (e.key === 'Enter' && e.target.matches('input:not([type=file])')) { e.preventDefault(); avancer(); } });
+  if (direct) f.addEventListener('click', e => { if (pointeur && e.target.type === 'radio') { clearTimeout(attente); attente = setTimeout(avancer, 650); } });
+  montrer(i, false);
+});
