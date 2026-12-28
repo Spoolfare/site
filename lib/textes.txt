@@ -1995,3 +1995,501 @@ Where can we reply?
 ¿Dónde le respondemos?
 Wohin dürfen wir antworten?
 Dove possiamo risponderle?
+
+Avant d’acheter ou de vendre
+Before you buy or sell
+Antes de comprar o vender
+Vor dem Kauf oder Verkauf
+Prima di comprare o vendere
+
+Qui examine les montres, quoi vérifier et quelle taille choisir.
+Who examines the watches, what to check and which size to choose.
+Quién examina los relojes, qué comprobar y qué tamaño elegir.
+Wer die Uhren prüft, worauf Sie achten sollten und welche Größe passt.
+Chi esamina gli orologi, cosa verificare e quale misura scegliere.
+
+À propos
+About
+Nosotros
+Über uns
+Chi siamo
+
+Guides
+Guides
+Guías
+Ratgeber
+Guide
+
+Acheter une montre d’occasion
+Buying a pre-owned watch
+Comprar un reloj de segunda mano
+Eine gebrauchte Uhr kaufen
+Comprare un orologio usato
+
+Choisir la bonne taille
+Choosing the right size
+Elegir el tamaño adecuado
+Die richtige Größe finden
+Scegliere la misura giusta
+
+Six points à vérifier, et les questions à envoyer au vendeur.
+Six things to check, and the questions to send the seller.
+Seis puntos que comprobar y las preguntas para el vendedor.
+Sechs Punkte zum Prüfen und die Fragen an den Verkäufer.
+Sei punti da verificare e le domande da inviare al venditore.
+
+Essayez un diamètre sur votre tour de poignet, à l’échelle.
+Try a diameter on your wrist size, drawn to scale.
+Pruebe un diámetro en su muñeca, a escala.
+Probieren Sie einen Durchmesser maßstabsgetreu an Ihrem Handgelenk aus.
+Provate un diametro sul vostro polso, in scala.
+
+Qui contrôle les montres
+Who checks the watches
+Quién revisa los relojes
+Wer die Uhren prüft
+Chi controlla gli orologi
+
+Une seule personne, deux contrôles et un envoi suivi.
+One person, two checks and tracked delivery.
+Una sola persona, dos controles y un envío con seguimiento.
+Eine Person, zwei Prüfungen und ein Versand mit Sendungsverfolgung.
+Una sola persona, due controlli e una spedizione tracciata.
+
+Qui est derrière Voctra, comment les montres sont contrôlées et comment elles sont envoyées.
+Who is behind Voctra, how the watches are checked and how they are shipped.
+Quién está detrás de Voctra, cómo se revisan los relojes y cómo se envían.
+Wer hinter Voctra steht, wie die Uhren geprüft und wie sie verschickt werden.
+Chi c’è dietro Voctra, come vengono controllati gli orologi e come vengono spediti.
+
+Une seule personne s’occupe de votre montre
+One person looks after your watch
+Una sola persona se ocupa de su reloj
+Eine Person kümmert sich um Ihre Uhr
+Una sola persona si occupa del vostro orologio
+
+Voctra achète, contrôle et vend des montres d’occasion. La même personne répond à vos messages, examine chaque montre et prépare son envoi.
+Voctra buys, checks and sells pre-owned watches. The same person answers your messages, examines each watch and prepares it for shipping.
+Voctra compra, revisa y vende relojes de segunda mano. La misma persona responde a sus mensajes, examina cada reloj y prepara su envío.
+Voctra kauft, prüft und verkauft gebrauchte Uhren. Dieselbe Person beantwortet Ihre Nachrichten, untersucht jede Uhr und bereitet den Versand vor.
+Voctra acquista, controlla e vende orologi usati. La stessa persona risponde ai vostri messaggi, esamina ogni orologio e ne prepara la spedizione.
+
+Deux contrôles avant chaque mise en vente
+Two checks before every sale
+Dos controles antes de cada puesta en venta
+Zwei Prüfungen vor jedem Verkauf
+Due controlli prima di ogni messa in vendita
+
+<strong>Contrôle visuel</strong>Boîtier, verre, cadran, aiguilles et bracelet. Le numéro de série est comparé au modèle, et aux papiers s’il y en a.
+<strong>Visual inspection</strong>Case, crystal, dial, hands and bracelet. The serial number is compared with the model, and with the papers if there are any.
+<strong>Control visual</strong>Caja, cristal, esfera, agujas y correa. El número de serie se compara con el modelo y con los papeles, si los hay.
+<strong>Sichtprüfung</strong>Gehäuse, Glas, Zifferblatt, Zeiger und Band. Die Seriennummer wird mit dem Modell und, falls vorhanden, mit den Papieren verglichen.
+<strong>Controllo visivo</strong>Cassa, vetro, quadrante, lancette e bracciale. Il numero di serie viene confrontato con il modello e con i documenti, se presenti.
+
+<strong>Mesure de précision</strong>Nous relevons combien de secondes la montre prend ou perd par jour. Demandez-nous le résultat avant d’acheter.
+<strong>Accuracy measurement</strong>We record how many seconds the watch gains or loses per day. Ask us for the result before you buy.
+<strong>Medición de la precisión</strong>Anotamos cuántos segundos adelanta o atrasa el reloj al día. Pídanos el resultado antes de comprar.
+<strong>Messung der Ganggenauigkeit</strong>Wir halten fest, wie viele Sekunden die Uhr pro Tag vor- oder nachgeht. Fragen Sie uns vor dem Kauf nach dem Ergebnis.
+<strong>Misura della precisione</strong>Rileviamo quanti secondi l’orologio guadagna o perde al giorno. Chiedeteci il risultato prima di acquistare.
+
+<strong>Ce qui reste à prévoir</strong>Ces contrôles ne remplacent ni une révision par un horloger, ni un test d’étanchéité. Si la fiche n’en parle pas, considérez qu’ils restent à faire.
+<strong>What is not included</strong>These checks replace neither a service by a watchmaker nor a water resistance test. If the listing does not mention them, assume they still need to be done.
+<strong>Lo que queda por hacer</strong>Estos controles no sustituyen una revisión por un relojero ni una prueba de estanqueidad. Si la ficha no los menciona, considere que están pendientes.
+<strong>Was noch offen bleibt</strong>Diese Prüfungen ersetzen weder eine Revision beim Uhrmacher noch einen Wasserdichtigkeitstest. Steht dazu nichts in der Beschreibung, gehen Sie davon aus, dass beides noch aussteht.
+<strong>Cosa resta da prevedere</strong>Questi controlli non sostituiscono né una revisione da un orologiaio né un test di impermeabilità. Se la scheda non ne parla, considerateli ancora da fare.
+
+Jusqu’à votre poignet
+All the way to your wrist
+Hasta su muñeca
+Bis an Ihr Handgelenk
+Fino al vostro polso
+
+<strong>Vous nous écrivez</strong>Chaque montre a son formulaire. Rien ne se paie sur le site : le règlement se convient avec vous.
+<strong>You write to us</strong>Each watch has its own form. Nothing is paid on the website: payment is arranged with you.
+<strong>Usted nos escribe</strong>Cada reloj tiene su formulario. No se paga nada en el sitio: el pago se acuerda con usted.
+<strong>Sie schreiben uns</strong>Jede Uhr hat ihr eigenes Formular. Auf der Website wird nichts bezahlt: Die Zahlung stimmen wir mit Ihnen ab.
+<strong>Ci scrivete</strong>Ogni orologio ha il suo modulo. Sul sito non si paga nulla: il pagamento si concorda con voi.
+
+<strong>Nous préparons le colis</strong>La montre part en envoi suivi et assuré.
+<strong>We prepare the parcel</strong>The watch is sent by tracked and insured delivery.
+<strong>Preparamos el paquete</strong>El reloj sale en un envío asegurado y con seguimiento.
+<strong>Wir packen das Paket</strong>Die Uhr wird versichert und mit Sendungsverfolgung verschickt.
+<strong>Prepariamo il pacco</strong>L’orologio parte con una spedizione tracciata e assicurata.
+
+<strong>Vous la recevez</strong>Nous livrons en France et dans toute l’Union européenne.
+<strong>You receive it</strong>We deliver in France and throughout the European Union.
+<strong>Usted lo recibe</strong>Enviamos a Francia y a toda la Unión Europea.
+<strong>Sie erhalten sie</strong>Wir liefern nach Frankreich und in die gesamte Europäische Union.
+<strong>Lo ricevete</strong>Consegniamo in Francia e in tutta l’Unione europea.
+
+Dans ce guide
+In this guide
+En esta guía
+In diesem Ratgeber
+In questa guida
+
+Six points à vérifier avant de payer, sans être horloger.
+Six things to check before you pay, no watchmaking skills needed.
+Seis puntos que comprobar antes de pagar, sin ser relojero.
+Sechs Punkte, die Sie vor dem Bezahlen prüfen können, auch ohne Uhrmacher zu sein.
+Sei punti da verificare prima di pagare, senza essere orologiai.
+
+Prix, cadran, boîtier, mouvement, étanchéité, papiers : ce qu’il faut vérifier avant d’acheter une montre d’occasion.
+Price, dial, case, movement, water resistance, papers: what to check before buying a pre-owned watch.
+Precio, esfera, caja, movimiento, estanqueidad, papeles: qué comprobar antes de comprar un reloj de segunda mano.
+Preis, Zifferblatt, Gehäuse, Werk, Wasserdichtigkeit, Papiere: was Sie vor dem Kauf einer gebrauchten Uhr prüfen sollten.
+Prezzo, quadrante, cassa, movimento, impermeabilità, documenti: cosa verificare prima di comprare un orologio usato.
+
+Le prix
+The price
+El precio
+Der Preis
+Il prezzo
+
+Cherchez plusieurs annonces de la même référence, dans un état proche, avec ou sans papiers. Regardez surtout les ventes conclues : un prix affiché n’est qu’une demande.
+Look for several listings of the same reference, in similar condition, with or without papers. Focus on completed sales: an asking price is only a request.
+Busque varios anuncios de la misma referencia, en un estado parecido, con o sin papeles. Fíjese sobre todo en las ventas cerradas: un precio anunciado es solo una petición.
+Suchen Sie mehrere Anzeigen derselben Referenz in ähnlichem Zustand, mit oder ohne Papiere. Achten Sie vor allem auf abgeschlossene Verkäufe: Ein Angebotspreis ist nur ein Wunsch.
+Cercate più annunci della stessa referenza, in condizioni simili, con o senza documenti. Guardate soprattutto le vendite concluse: un prezzo esposto è solo una richiesta.
+
+Ajoutez le coût d’une révision si la dernière est inconnue. Un prix très en dessous des autres a toujours une raison : demandez-la avant de vous réjouir.
+Add the cost of a service if the last one is unknown. A price far below the others always has a reason: ask for it before you celebrate.
+Añada el coste de una revisión si se desconoce la última. Un precio muy inferior a los demás siempre tiene un motivo: pregúntelo antes de alegrarse.
+Rechnen Sie die Kosten einer Revision hinzu, wenn die letzte unbekannt ist. Ein Preis weit unter den anderen hat immer einen Grund: Fragen Sie danach, bevor Sie sich freuen.
+Aggiungete il costo di una revisione se non si conosce l’ultima. Un prezzo molto più basso degli altri ha sempre un motivo: chiedetelo prima di rallegrarvi.
+
+Sur une photo nette et de face, les lettres doivent avoir des bords francs et les index être alignés. Des lettres baveuses peuvent trahir un cadran repeint.
+On a sharp, straight-on photo, the lettering should have clean edges and the hour markers should line up. Blurry lettering can reveal a repainted dial.
+En una foto nítida y de frente, las letras deben tener bordes limpios y los índices estar alineados. Unas letras borrosas pueden delatar una esfera repintada.
+Auf einem scharfen Foto von vorn sollten die Buchstaben klare Kanten haben und die Indizes gerade sitzen. Verlaufene Schrift kann auf ein neu lackiertes Zifferblatt hinweisen.
+In una foto nitida e frontale, le lettere devono avere bordi netti e gli indici essere allineati. Lettere sbavate possono tradire un quadrante ridipinto.
+
+Comparez la matière lumineuse du cadran et celle des aiguilles. Des teintes très différentes indiquent souvent une pièce remplacée. Ce n’est pas grave si c’est annoncé et compté dans le prix.
+Compare the luminous material on the dial with that on the hands. Very different shades often mean a part has been replaced. That is fine if it is disclosed and reflected in the price.
+Compare el material luminoso de la esfera con el de las agujas. Unos tonos muy distintos suelen indicar una pieza sustituida. No es grave si se informa y se refleja en el precio.
+Vergleichen Sie die Leuchtmasse auf dem Zifferblatt mit der auf den Zeigern. Sehr unterschiedliche Farbtöne deuten oft auf ein ersetztes Teil hin. Das ist nicht schlimm, wenn es angegeben und im Preis berücksichtigt ist.
+Confrontate il materiale luminoso del quadrante con quello delle lancette. Tonalità molto diverse indicano spesso un pezzo sostituito. Non è grave se è dichiarato e considerato nel prezzo.
+
+Le boîtier et le numéro de série
+The case and the serial number
+La caja y el número de serie
+Das Gehäuse und die Seriennummer
+La cassa e il numero di serie
+
+Des arêtes devenues rondes et des gravures peu profondes signalent un boîtier trop poli. Le métal enlevé ne revient pas.
+Rounded edges and shallow engravings are signs of an over-polished case. The metal that was removed never comes back.
+Unas aristas redondeadas y unos grabados poco profundos indican una caja demasiado pulida. El metal retirado no vuelve.
+Rund gewordene Kanten und flache Gravuren weisen auf ein zu stark poliertes Gehäuse hin. Abgetragenes Metall kommt nicht zurück.
+Spigoli arrotondati e incisioni poco profonde segnalano una cassa lucidata troppo. Il metallo tolto non torna.
+
+Demandez une photo du numéro de série et de la référence. Ils doivent correspondre au modèle et aux papiers. Si le vendeur préfère masquer quelques chiffres en public, il peut vous les donner en privé.
+Ask for a photo of the serial number and the reference. They must match the model and the papers. If the seller prefers to hide a few digits in public, they can give them to you privately.
+Pida una foto del número de serie y de la referencia. Deben coincidir con el modelo y con los papeles. Si el vendedor prefiere ocultar algunas cifras en público, puede dárselas en privado.
+Bitten Sie um ein Foto der Seriennummer und der Referenz. Sie müssen zum Modell und zu den Papieren passen. Möchte der Verkäufer einige Ziffern öffentlich verdecken, kann er sie Ihnen privat mitteilen.
+Chiedete una foto del numero di serie e della referenza. Devono corrispondere al modello e ai documenti. Se il venditore preferisce nascondere alcune cifre in pubblico, può comunicarvele in privato.
+
+Une montre mécanique avance ou retarde un peu chaque jour. Un chronomètre certifié COSC est testé entre −4 et +6 secondes par jour en moyenne. Pour les autres, une dizaine de secondes n’a rien d’inquiétant.
+A mechanical watch gains or loses a little every day. A COSC-certified chronometer is tested to between −4 and +6 seconds per day on average. For other watches, around ten seconds is nothing to worry about.
+Un reloj mecánico adelanta o atrasa un poco cada día. Un cronómetro certificado por el COSC se prueba entre −4 y +6 segundos al día de media. En los demás, unos diez segundos no son motivo de preocupación.
+Eine mechanische Uhr geht jeden Tag etwas vor oder nach. Ein COSC-zertifiziertes Chronometer wird auf durchschnittlich −4 bis +6 Sekunden pro Tag geprüft. Bei anderen Uhren sind rund zehn Sekunden kein Grund zur Sorge.
+Un orologio meccanico avanza o ritarda un po’ ogni giorno. Un cronometro certificato COSC è testato tra −4 e +6 secondi al giorno in media. Per gli altri, una decina di secondi non è preoccupante.
+
+Demandez une courte vidéo : la trotteuse avance, la couronne règle l’heure sans forcer, la date saute. Sur un chronographe, faites démarrer, arrêter et remettre à zéro les compteurs.
+Ask for a short video: the seconds hand runs, the crown sets the time without force, the date changes. On a chronograph, have the counters started, stopped and reset.
+Pida un vídeo corto: el segundero avanza, la corona ajusta la hora sin forzar, la fecha cambia. En un cronógrafo, pida que pongan en marcha, paren y pongan a cero los contadores.
+Bitten Sie um ein kurzes Video: Der Sekundenzeiger läuft, die Krone stellt die Zeit ohne Kraft, das Datum springt um. Bei einem Chronographen lassen Sie die Zähler starten, stoppen und zurücksetzen.
+Chiedete un breve video: la lancetta dei secondi avanza, la corona regola l’ora senza forzare, la data scatta. Su un cronografo, fate avviare, fermare e azzerare i contatori.
+
+L’étanchéité
+Water resistance
+La estanqueidad
+Die Wasserdichtigkeit
+L’impermeabilità
+
+La valeur écrite sur le cadran date de la sortie d’usine. Les joints vieillissent. Sans test récent, gardez la montre loin de l’eau, même si c’est une plongeuse.
+The rating on the dial dates from when the watch left the factory. Gaskets age. Without a recent test, keep the watch away from water, even a diver.
+El valor escrito en la esfera es el de salida de fábrica. Las juntas envejecen. Sin una prueba reciente, mantenga el reloj lejos del agua, aunque sea de buceo.
+Der Wert auf dem Zifferblatt gilt für den Zustand ab Werk. Dichtungen altern. Halten Sie die Uhr ohne aktuellen Test vom Wasser fern, auch wenn es eine Taucheruhr ist.
+Il valore scritto sul quadrante risale all’uscita dalla fabbrica. Le guarnizioni invecchiano. Senza un test recente, tenete l’orologio lontano dall’acqua, anche se è un subacqueo.
+
+Les papiers et le vendeur
+The papers and the seller
+Los papeles y el vendedor
+Die Papiere und der Verkäufer
+I documenti e il venditore
+
+La boîte et les papiers aident à confirmer l’origine, mais ils peuvent venir d’une autre montre : vérifiez que les numéros sont identiques. Demandez aussi une preuve d’achat ou une facture de révision.
+The box and papers help confirm the origin, but they may come from another watch: check that the numbers are identical. Also ask for proof of purchase or a service invoice.
+La caja y los papeles ayudan a confirmar el origen, pero pueden venir de otro reloj: compruebe que los números sean idénticos. Pida también una prueba de compra o una factura de revisión.
+Box und Papiere helfen, die Herkunft zu bestätigen, können aber von einer anderen Uhr stammen: Prüfen Sie, ob die Nummern übereinstimmen. Bitten Sie auch um einen Kaufbeleg oder eine Revisionsrechnung.
+La scatola e i documenti aiutano a confermare l’origine, ma possono provenire da un altro orologio: verificate che i numeri siano identici. Chiedete anche una prova d’acquisto o una fattura di revisione.
+
+Un vendeur sérieux accepte vos questions, envoie des photos récentes et ne vous presse pas. Gardez vos échanges par écrit et choisissez un paiement qui laisse une trace.
+A serious seller welcomes your questions, sends recent photos and does not rush you. Keep your exchanges in writing and choose a payment method that leaves a record.
+Un vendedor serio acepta sus preguntas, envía fotos recientes y no le mete prisa. Conserve los mensajes por escrito y elija un pago que deje rastro.
+Ein seriöser Verkäufer beantwortet Ihre Fragen, schickt aktuelle Fotos und drängt Sie nicht. Halten Sie alles schriftlich fest und wählen Sie eine nachvollziehbare Zahlungsart.
+Un venditore serio accetta le vostre domande, invia foto recenti e non vi mette fretta. Conservate gli scambi per iscritto e scegliete un pagamento tracciabile.
+
+Les questions à envoyer
+The questions to send
+Las preguntas que enviar
+Die Fragen zum Verschicken
+Le domande da inviare
+
+Quelle est la référence exacte, et le numéro de série correspond-il aux papiers ?
+What is the exact reference, and does the serial number match the papers?
+¿Cuál es la referencia exacta y coincide el número de serie con los papeles?
+Wie lautet die genaue Referenz, und stimmt die Seriennummer mit den Papieren überein?
+Qual è la referenza esatta e il numero di serie corrisponde ai documenti?
+
+De quand date la dernière révision ? Avez-vous la facture ?
+When was the last service? Do you have the invoice?
+¿De cuándo es la última revisión? ¿Tiene la factura?
+Wann war die letzte Revision? Haben Sie die Rechnung?
+A quando risale l’ultima revisione? Avete la fattura?
+
+Le cadran, les aiguilles ou la lunette ont-ils été remplacés ou repeints ?
+Have the dial, hands or bezel been replaced or repainted?
+¿Se han sustituido o repintado la esfera, las agujas o el bisel?
+Wurden Zifferblatt, Zeiger oder Lünette ersetzt oder neu lackiert?
+Il quadrante, le lancette o la ghiera sono stati sostituiti o ridipinti?
+
+Le boîtier a-t-il été poli ?
+Has the case been polished?
+¿Se ha pulido la caja?
+Wurde das Gehäuse poliert?
+La cassa è stata lucidata?
+
+Combien de secondes la montre prend-elle ou perd-elle par jour ?
+How many seconds does the watch gain or lose per day?
+¿Cuántos segundos adelanta o atrasa el reloj al día?
+Wie viele Sekunden geht die Uhr pro Tag vor oder nach?
+Quanti secondi guadagna o perde l’orologio al giorno?
+
+L’étanchéité a-t-elle été testée récemment ?
+Has the water resistance been tested recently?
+¿Se ha probado recientemente la estanqueidad?
+Wurde die Wasserdichtigkeit kürzlich geprüft?
+L’impermeabilità è stata testata di recente?
+
+Pouvez-vous m’envoyer une photo prise aujourd’hui et une courte vidéo ?
+Can you send me a photo taken today and a short video?
+¿Puede enviarme una foto hecha hoy y un vídeo corto?
+Können Sie mir ein heute aufgenommenes Foto und ein kurzes Video schicken?
+Potete inviarmi una foto scattata oggi e un breve video?
+
+Copier les questions
+Copy the questions
+Copiar las preguntas
+Fragen kopieren
+Copia le domande
+
+Questions copiées
+Questions copied
+Preguntas copiadas
+Fragen kopiert
+Domande copiate
+
+Sélectionnez la liste pour la copier
+Select the list to copy it
+Seleccione la lista para copiarla
+Liste zum Kopieren markieren
+Selezionate la lista per copiarla
+
+Et ensuite
+What next
+Y después
+Und danach
+E poi
+
+Une annonce vous fait hésiter ? Demandez-nous un avis.
+Not sure about a listing? Ask us for an opinion.
+¿Duda ante un anuncio? Pídanos opinión.
+Sie sind bei einer Anzeige unsicher? Fragen Sie uns nach unserer Meinung.
+Un annuncio vi lascia in dubbio? Chiedeteci un parere.
+
+Essayez une taille
+Try a size
+Pruebe un tamaño
+Probieren Sie eine Größe
+Provate una misura
+
+Tour de poignet
+Wrist size
+Contorno de muñeca
+Handgelenkumfang
+Circonferenza del polso
+
+Diamètre du boîtier
+Case diameter
+Diámetro de la caja
+Gehäusedurchmesser
+Diametro della cassa
+
+De corne à corne
+Lug to lug
+De asa a asa
+Von Horn zu Horn
+Da ansa ad ansa
+
+<strong>Discrète</strong>Elle laisse beaucoup de poignet visible, comme beaucoup de montres anciennes.
+<strong>Discreet</strong>It leaves a lot of wrist visible, like many vintage watches.
+<strong>Discreto</strong>Deja mucha muñeca a la vista, como muchos relojes antiguos.
+<strong>Dezent</strong>Sie lässt viel vom Handgelenk frei, wie viele ältere Uhren.
+<strong>Discreto</strong>Lascia molto polso in vista, come tanti orologi d’epoca.
+
+<strong>Équilibrée</strong>Les cornes restent bien à l’intérieur du poignet.
+<strong>Balanced</strong>The lugs stay well within the wrist.
+<strong>Equilibrado</strong>Las asas quedan bien dentro de la muñeca.
+<strong>Ausgewogen</strong>Die Hörner bleiben deutlich innerhalb des Handgelenks.
+<strong>Equilibrato</strong>Le anse restano ben all’interno del polso.
+
+<strong>Présente</strong>Elle occupe presque toute la largeur. Des cornes courbées aideront.
+<strong>Bold</strong>It takes up almost the full width. Curved lugs will help.
+<strong>Con presencia</strong>Ocupa casi todo el ancho. Unas asas curvadas ayudarán.
+<strong>Markant</strong>Sie nimmt fast die ganze Breite ein. Gebogene Hörner helfen.
+<strong>Importante</strong>Occupa quasi tutta la larghezza. Le anse curve aiutano.
+
+<strong>Trop longue</strong>Les cornes arrivent au bord du poignet ou le dépassent.
+<strong>Too long</strong>The lugs reach the edge of the wrist or go past it.
+<strong>Demasiado largo</strong>Las asas llegan al borde de la muñeca o lo sobrepasan.
+<strong>Zu lang</strong>Die Hörner reichen bis an den Rand des Handgelenks oder darüber hinaus.
+<strong>Troppo lungo</strong>Le anse arrivano al bordo del polso o lo superano.
+
+Estimation d’après une forme de poignet moyenne. Rien ne remplace un essai.
+Estimate based on an average wrist shape. Nothing replaces trying it on.
+Estimación según una forma de muñeca media. Nada sustituye a probárselo.
+Schätzung anhand einer durchschnittlichen Handgelenkform. Nichts ersetzt das Anprobieren.
+Stima basata su una forma media del polso. Niente sostituisce una prova.
+
+Le diamètre ne dit pas tout. Voici les mesures qui comptent, et comment les prendre chez vous.
+Diameter is not the whole story. Here are the measurements that matter, and how to take them at home.
+El diámetro no lo dice todo. Estas son las medidas que cuentan y cómo tomarlas en casa.
+Der Durchmesser sagt nicht alles. Hier sind die Maße, auf die es ankommt, und wie Sie sie zu Hause nehmen.
+Il diametro non dice tutto. Ecco le misure che contano e come prenderle a casa.
+
+Tour de poignet, diamètre, longueur de corne à corne : trouvez la taille de montre qui vous va.
+Wrist size, diameter, lug-to-lug length: find the watch size that suits you.
+Contorno de muñeca, diámetro, longitud de asa a asa: encuentre el tamaño de reloj que le va.
+Handgelenkumfang, Durchmesser, Länge von Horn zu Horn: Finden Sie die passende Uhrengröße.
+Circonferenza del polso, diametro, lunghezza da ansa ad ansa: trovate la misura di orologio adatta a voi.
+
+Mesurer son poignet
+Measuring your wrist
+Medir la muñeca
+Das Handgelenk messen
+Misurare il polso
+
+Passez un ruban de couture juste au-dessus de l’os, là où vous portez la montre, sans serrer. Une ficelle et une règle font aussi l’affaire.
+Wrap a tape measure just above the wrist bone, where you wear your watch, without pulling it tight. A piece of string and a ruler also work.
+Pase una cinta métrica justo por encima del hueso, donde lleva el reloj, sin apretar. Un cordel y una regla también sirven.
+Legen Sie ein Maßband direkt oberhalb des Knochens an, dort wo Sie die Uhr tragen, ohne es festzuziehen. Schnur und Lineal gehen auch.
+Passate un metro da sarta appena sopra l’osso, dove portate l’orologio, senza stringere. Vanno bene anche uno spago e un righello.
+
+Mesurez en fin de journée : le poignet gonfle un peu avec la chaleur et l’activité.
+Measure at the end of the day: wrists swell a little with heat and activity.
+Mida al final del día: la muñeca se hincha un poco con el calor y la actividad.
+Messen Sie am Ende des Tages: Das Handgelenk schwillt bei Wärme und Bewegung etwas an.
+Misurate a fine giornata: il polso si gonfia un po’ con il caldo e l’attività.
+
+Les quatre mesures d’une montre
+The four measurements of a watch
+Las cuatro medidas de un reloj
+Die vier Maße einer Uhr
+Le quattro misure di un orologio
+
+Le diamètre
+Diameter
+El diámetro
+Der Durchmesser
+Il diametro
+
+La largeur du boîtier, sans la couronne. C’est la mesure la plus citée dans les annonces.
+The width of the case, without the crown. It is the measurement most often given in listings.
+El ancho de la caja, sin la corona. Es la medida más citada en los anuncios.
+Die Breite des Gehäuses ohne Krone. Dieses Maß steht am häufigsten in Anzeigen.
+La larghezza della cassa, senza la corona. È la misura più citata negli annunci.
+
+La longueur totale, d’une attache du bracelet à l’autre. C’est elle qui décide si la montre dépasse du poignet.
+The total length, from one strap attachment to the other. This decides whether the watch overhangs your wrist.
+La longitud total, de un enganche de la correa al otro. Es la que decide si el reloj sobresale de la muñeca.
+Die Gesamtlänge von einem Bandansatz zum anderen. Sie entscheidet, ob die Uhr über das Handgelenk hinausragt.
+La lunghezza totale, da un attacco del cinturino all’altro. È questa a decidere se l’orologio sporge dal polso.
+
+L’épaisseur
+Thickness
+El grosor
+Die Höhe
+Lo spessore
+
+Sous 10 mm, une montre se glisse facilement sous une manche. Les plongeuses et les chronographes sont souvent plus épais.
+Under 10 mm, a watch slips easily under a sleeve. Divers and chronographs are often thicker.
+Con menos de 10 mm, un reloj se desliza fácilmente bajo la manga. Los de buceo y los cronógrafos suelen ser más gruesos.
+Unter 10 mm passt eine Uhr leicht unter den Ärmel. Taucheruhren und Chronographen sind oft höher.
+Sotto i 10 mm, un orologio passa facilmente sotto la manica. I subacquei e i cronografi sono spesso più spessi.
+
+L’entrecorne
+Lug width
+El ancho entre asas
+Die Bandanstoßbreite
+La larghezza tra le anse
+
+La largeur du bracelet au niveau du boîtier, souvent entre 18 et 22 mm. Elle sert à choisir un bracelet de rechange.
+The width of the strap where it meets the case, often between 18 and 22 mm. You need it to choose a replacement strap.
+El ancho de la correa junto a la caja, a menudo entre 18 y 22 mm. Sirve para elegir una correa de repuesto.
+Die Breite des Bandes am Gehäuse, oft zwischen 18 und 22 mm. Sie brauchen sie für die Wahl eines Ersatzbandes.
+La larghezza del cinturino all’altezza della cassa, spesso tra 18 e 22 mm. Serve per scegliere un cinturino di ricambio.
+
+Repères par tour de poignet
+Guidelines by wrist size
+Referencias según la muñeca
+Richtwerte nach Handgelenkumfang
+Riferimenti per circonferenza del polso
+
+{0} à {1} mm
+{0} to {1} mm
+{0} a {1} mm
+{0} bis {1} mm
+da {0} a {1} mm
+
+Ce sont des habitudes, pas des règles. Si une montre plus grande ou plus petite vous plaît, portez-la.
+These are habits, not rules. If you like a larger or smaller watch, wear it.
+Son costumbres, no reglas. Si le gusta un reloj más grande o más pequeño, llévelo.
+Das sind Gewohnheiten, keine Regeln. Wenn Ihnen eine größere oder kleinere Uhr gefällt, tragen Sie sie.
+Sono abitudini, non regole. Se vi piace un orologio più grande o più piccolo, indossatelo.
+
+Ce qui trompe l’œil
+What fools the eye
+Lo que engaña a la vista
+Was das Auge täuscht
+Cosa inganna l’occhio
+
+À diamètre égal, un cadran clair et une lunette fine font paraître une montre plus grande. Une lunette de plongée épaisse la fait paraître plus petite.
+At the same diameter, a light dial and a thin bezel make a watch look larger. A thick dive bezel makes it look smaller.
+Con el mismo diámetro, una esfera clara y un bisel fino hacen que un reloj parezca más grande. Un bisel de buceo grueso lo hace parecer más pequeño.
+Bei gleichem Durchmesser lassen ein helles Zifferblatt und eine schmale Lünette eine Uhr größer wirken. Eine breite Taucherlünette lässt sie kleiner wirken.
+A parità di diametro, un quadrante chiaro e una ghiera sottile fanno sembrare un orologio più grande. Una ghiera subacquea spessa lo fa sembrare più piccolo.
+
+Une montre carrée porte plus grand qu’une ronde de même largeur. Un bracelet acier ajoute aussi de la présence et du poids.
+A square watch wears larger than a round one of the same width. A steel bracelet also adds presence and weight.
+Un reloj cuadrado parece más grande que uno redondo de la misma anchura. Un brazalete de acero también añade presencia y peso.
+Eine quadratische Uhr wirkt größer als eine runde gleicher Breite. Ein Stahlband sorgt ebenfalls für mehr Präsenz und Gewicht.
+Un orologio quadrato veste più grande di uno rotondo della stessa larghezza. Anche un bracciale in acciaio aggiunge presenza e peso.
+
+Essayer sans la montre
+Trying it without the watch
+Probar sin el reloj
+Anprobieren ohne Uhr
+Provare senza l’orologio
+
+Découpez dans du carton un rond au diamètre indiqué, ajoutez les cornes à la bonne longueur, puis posez-le sur votre poignet. Regardez-vous dans un miroir plutôt que de près : c’est ainsi que les autres la verront.
+Cut a cardboard circle to the stated diameter, add lugs of the right length, then place it on your wrist. Look in a mirror rather than up close: that is how others will see it.
+Recorte en cartón un círculo del diámetro indicado, añada las asas con la longitud correcta y póngalo sobre la muñeca. Mírese en un espejo y no de cerca: así lo verán los demás.
+Schneiden Sie aus Karton einen Kreis mit dem angegebenen Durchmesser aus, ergänzen Sie die Hörner in der richtigen Länge und legen Sie ihn auf Ihr Handgelenk. Schauen Sie in einen Spiegel statt aus der Nähe: So sehen andere die Uhr.
+Ritagliate nel cartone un cerchio del diametro indicato, aggiungete le anse della lunghezza giusta e appoggiatelo sul polso. Guardatevi allo specchio invece che da vicino: è così che lo vedranno gli altri.
+
+Champ obligatoire
+Required field
+Campo obligatorio
+Pflichtfeld
+Campo obbligatorio
