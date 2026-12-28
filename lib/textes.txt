@@ -1,0 +1,1727 @@
+Acheter
+Buy
+Comprar
+Kaufen
+Acquistare
+
+Vendre
+Sell
+Vender
+Verkaufen
+Vendere
+
+Conseil
+Advice
+Consejos
+Beratung
+Consigli
+
+Contact
+Contact
+Contacto
+Kontakt
+Contatti
+
+Aller au contenu
+Skip to content
+Ir al contenido
+Zum Inhalt springen
+Vai al contenuto
+
+Menu principal
+Main menu
+Menú principal
+Hauptmenü
+Menu principale
+
+Choisir la langue
+Choose language
+Elegir idioma
+Sprache wählen
+Scegli la lingua
+
+Mode sombre
+Dark mode
+Modo oscuro
+Dunkler Modus
+Modalità scura
+
+{0} · montres d’occasion
+{0} · pre-owned watches
+{0} · relojes de segunda mano
+{0} · gebrauchte Uhren
+{0} · orologi di seconda mano
+
+La boutique
+The shop
+La tienda
+Das Geschäft
+Il negozio
+
+Nous écrire
+Write to us
+Escríbanos
+Schreiben Sie uns
+Scriveteci
+
+Services
+Services
+Servicios
+Leistungen
+Servizi
+
+Montres en vente
+Watches for sale
+Relojes en venta
+Uhren im Angebot
+Orologi in vendita
+
+Vendre ma montre
+Sell my watch
+Vender mi reloj
+Meine Uhr verkaufen
+Vendi il mio orologio
+
+Choisir ma montre
+Choose my watch
+Elegir mi reloj
+Meine Uhr finden
+Scegli il mio orologio
+
+Suivi
+Follow-up
+Seguimiento
+Status
+Stato
+
+Suivre ma proposition
+Track my submission
+Seguir mi propuesta
+Mein Angebot verfolgen
+Segui la mia proposta
+
+Mentions légales et données
+Legal notice and privacy
+Aviso legal y datos
+Impressum und Datenschutz
+Note legali e dati
+
+facultatif
+optional
+opcional
+freiwillig
+facoltativo
+
+Choisir
+Choose
+Elegir
+Auswählen
+Scegli
+
+Photos
+Photos
+Fotos
+Fotos
+Foto
+
+Photo {0}
+Photo {0}
+Foto {0}
+Foto {0}
+Foto {0}
+
+Votre nom
+Your name
+Su nombre
+Ihr Name
+Il suo nome
+
+E-mail
+Email
+Correo electrónico
+E-Mail
+E-mail
+
+Téléphone
+Phone
+Teléfono
+Telefon
+Telefono
+
+Ne pas remplir
+Do not fill in
+No rellenar
+Nicht ausfüllen
+Non compilare
+
+Vos coordonnées servent uniquement à vous répondre. <a href="/mentions-legales#donnees">En savoir plus</a>
+We only use your details to reply to you. <a href="/mentions-legales#donnees">Learn more</a>
+Sus datos se usan únicamente para responderle. <a href="/mentions-legales#donnees">Más información</a>
+Ihre Angaben dienen nur dazu, Ihnen zu antworten. <a href="/mentions-legales#donnees">Mehr erfahren</a>
+I suoi dati servono solo a risponderle. <a href="/mentions-legales#donnees">Scopri di più</a>
+
+Automatique
+Automatic
+Automático
+Automatik
+Automatico
+
+Mécanique à remontage manuel
+Hand-wound mechanical
+Mecánico de cuerda manual
+Mechanisch mit Handaufzug
+Meccanico a carica manuale
+
+Quartz
+Quartz
+Cuarzo
+Quarz
+Quarzo
+
+Sport
+Sports
+Deportivo
+Sportuhr
+Sportivo
+
+Plongée
+Diver
+Buceo
+Taucheruhr
+Subacqueo
+
+Habillée
+Dress
+De vestir
+Eleganter Klassiker
+Elegante
+
+Chronographe
+Chronograph
+Cronógrafo
+Chronograph
+Cronografo
+
+Terrain
+Field
+De campo
+Fielduhr
+Da campo
+
+Comme neuf
+Like new
+Como nuevo
+Wie neu
+Come nuovo
+
+Très bon
+Very good
+Muy bueno
+Sehr gut
+Molto buono
+
+Bon, traces d’usage
+Good, signs of wear
+Bueno, con marcas de uso
+Gut, mit Gebrauchsspuren
+Buono, segni d’uso
+
+Correct, à réviser
+Fair, needs servicing
+Aceptable, necesita revisión
+Akzeptabel, Revision nötig
+Discreto, da revisionare
+
+Ne fonctionne pas
+Not working
+No funciona
+Funktioniert nicht
+Non funziona
+
+En vente
+For sale
+En venta
+Verfügbar
+In vendita
+
+Réservée
+Reserved
+Reservado
+Reserviert
+Riservato
+
+Vendue
+Sold
+Vendido
+Verkauft
+Venduto
+
+Brouillon
+Draft
+Borrador
+Entwurf
+Bozza
+
+Exemple
+Sample
+Ejemplo
+Beispiel
+Esempio
+
+Le verre
+The crystal
+El cristal
+Das Glas
+Il vetro
+
+Saphir, minéral ou plexiglas : chacun vieillit à sa façon. Un plexi rayé se polit, un saphir ébréché se remplace.
+Sapphire, mineral or acrylic: each ages in its own way. Scratched acrylic can be polished, chipped sapphire has to be replaced.
+Zafiro, mineral o plexiglás: cada uno envejece a su manera. Un plexi rayado se pule, un zafiro astillado se sustituye.
+Saphir, Mineral oder Plexiglas: Jedes altert auf seine Art. Zerkratztes Plexiglas lässt sich polieren, angeschlagenes Saphirglas muss ersetzt werden.
+Zaffiro, minerale o plexiglas: ognuno invecchia a modo suo. Un plexi graffiato si lucida, uno zaffiro scheggiato si sostituisce.
+
+Le cadran et les aiguilles
+The dial and hands
+La esfera y las agujas
+Zifferblatt und Zeiger
+Il quadrante e le lancette
+
+Sur une montre ancienne, l’essentiel de la valeur est là. Un cadran repeint ou des aiguilles changées pèsent sur le prix.
+On a vintage watch, most of the value is here. A repainted dial or replaced hands weigh on the price.
+En un reloj antiguo, la mayor parte del valor está aquí. Una esfera repintada o unas agujas cambiadas afectan al precio.
+Bei einer alten Uhr steckt hier der größte Teil des Werts. Ein übermaltes Zifferblatt oder getauschte Zeiger drücken den Preis.
+In un orologio d’epoca gran parte del valore è qui. Un quadrante ridipinto o lancette sostituite incidono sul prezzo.
+
+Le fond
+The case back
+El fondo
+Der Gehäuseboden
+Il fondello
+
+On y lit souvent la référence et le numéro de série. Ils doivent correspondre au modèle, et aux papiers s’il y en a.
+It often carries the reference and serial number. They should match the model, and the papers if there are any.
+Ahí suelen leerse la referencia y el número de serie. Deben coincidir con el modelo, y con los papeles si los hay.
+Hier stehen oft Referenz und Seriennummer. Sie müssen zum Modell passen, und zu den Papieren, falls vorhanden.
+Vi si leggono spesso la referenza e il numero di serie. Devono corrispondere al modello, e ai documenti se ci sono.
+
+Le mouvement
+The movement
+El movimiento
+Das Uhrwerk
+Il movimento
+
+Ponts, rouages, balancier. La date de la dernière révision compte autant que l’état du boîtier.
+Bridges, gears, balance wheel. The date of the last service matters as much as the condition of the case.
+Puentes, engranajes, volante. La fecha de la última revisión importa tanto como el estado de la caja.
+Brücken, Räderwerk, Unruh. Das Datum der letzten Revision zählt so viel wie der Zustand des Gehäuses.
+Ponti, ruotismi, bilanciere. La data dell’ultima revisione conta quanto lo stato della cassa.
+
+Montres d’occasion à vendre, rachat de votre montre sur photos et aide pour choisir.
+Pre-owned watches for sale, offers for your watch from photos, and help choosing.
+Relojes de segunda mano en venta, compra de su reloj a partir de fotos y ayuda para elegir.
+Gebrauchte Uhren zum Kauf, Ankauf Ihrer Uhr anhand von Fotos und Hilfe bei der Auswahl.
+Orologi di seconda mano in vendita, acquisto del suo orologio tramite foto e aiuto nella scelta.
+
+Votre prochaine montre a déjà vécu.
+Your next watch has already lived.
+Su próximo reloj ya ha vivido.
+Ihre nächste Uhr hat schon gelebt.
+Il suo prossimo orologio ha già vissuto.
+
+Achat, vente et conseil en montres d’occasion.
+Buying, selling and advice on pre-owned watches.
+Compra, venta y asesoramiento en relojes de segunda mano.
+Ankauf, Verkauf und Beratung rund um gebrauchte Uhren.
+Acquisto, vendita e consigli su orologi di seconda mano.
+
+Voir les montres
+View watches
+Ver los relojes
+Uhren ansehen
+Vedi gli orologi
+
+Bien choisir sa montre
+How to choose a watch
+Cómo elegir un reloj
+Die richtige Uhr wählen
+Come scegliere un orologio
+
+Dernières arrivées
+Latest arrivals
+Últimas llegadas
+Neu eingetroffen
+Ultimi arrivi
+
+Toutes les montres
+All watches
+Todos los relojes
+Alle Uhren
+Tutti gli orologi
+
+Aucune montre en vente pour le moment. <a href="/contact">Dites-nous ce que vous cherchez</a>.
+No watches for sale right now. <a href="/contact">Tell us what you are looking for</a>.
+No hay relojes en venta por ahora. <a href="/contact">Díganos qué busca</a>.
+Zurzeit sind keine Uhren im Angebot. <a href="/contact">Sagen Sie uns, was Sie suchen</a>.
+Nessun orologio in vendita al momento. <a href="/contact">Ci dica cosa cerca</a>.
+
+Vendez-nous votre montre
+Sell us your watch
+Véndanos su reloj
+Verkaufen Sie uns Ihre Uhr
+Ci venda il suo orologio
+
+<strong>Vous la décrivez</strong>Marque, modèle, état, quelques photos et le prix que vous en attendez.
+<strong>You describe it</strong>Brand, model, condition, a few photos and the price you have in mind.
+<strong>Usted lo describe</strong>Marca, modelo, estado, algunas fotos y el precio que espera.
+<strong>Sie beschreiben sie</strong>Marke, Modell, Zustand, ein paar Fotos und Ihre Preisvorstellung.
+<strong>Lei lo descrive</strong>Marca, modello, stato, qualche foto e il prezzo che si aspetta.
+
+<strong>Nous l’étudions</strong>Notre offre s’affiche sur votre lien de suivi personnel.
+<strong>We assess it</strong>Our offer appears on your personal tracking link.
+<strong>Nosotros lo estudiamos</strong>Nuestra oferta aparece en su enlace de seguimiento personal.
+<strong>Wir prüfen sie</strong>Unser Angebot erscheint auf Ihrem persönlichen Statuslink.
+<strong>Noi lo valutiamo</strong>La nostra offerta appare sul suo link personale.
+
+<strong>Vous décidez</strong>Vous acceptez ou refusez en un clic. Rien n’est engagé avant.
+<strong>You decide</strong>Accept or decline in one click. Nothing is binding before that.
+<strong>Usted decide</strong>Acepta o rechaza con un clic. Antes no hay ningún compromiso.
+<strong>Sie entscheiden</strong>Mit einem Klick annehmen oder ablehnen. Vorher ist nichts verbindlich.
+<strong>Lei decide</strong>Accetta o rifiuta con un clic. Prima non c’è alcun impegno.
+
+Demander une offre
+Request an offer
+Pedir una oferta
+Angebot anfordern
+Richiedi un’offerta
+
+Vous hésitez ?
+Not sure?
+¿Tiene dudas?
+Noch unentschlossen?
+È indeciso?
+
+Quatre questions suffisent pour savoir quoi chercher. Commençons par le budget.
+Four questions are enough to know what to look for. Let’s start with the budget.
+Cuatro preguntas bastan para saber qué buscar. Empecemos por el presupuesto.
+Vier Fragen genügen, um zu wissen, wonach Sie suchen. Beginnen wir mit dem Budget.
+Bastano quattro domande per sapere cosa cercare. Cominciamo dal budget.
+
+Moins de {0}
+Under {0}
+Menos de {0}
+Unter {0}
+Meno di {0}
+
+Plus récentes
+Newest
+Más recientes
+Neueste
+Più recenti
+
+Prix croissant
+Price: low to high
+Precio ascendente
+Preis aufsteigend
+Prezzo crescente
+
+Prix décroissant
+Price: high to low
+Precio descendente
+Preis absteigend
+Prezzo decrescente
+
+Toutes les montres d’occasion en vente.
+All pre-owned watches for sale.
+Todos los relojes de segunda mano en venta.
+Alle gebrauchten Uhren im Angebot.
+Tutti gli orologi di seconda mano in vendita.
+
+Recherche
+Search
+Buscar
+Suche
+Cerca
+
+Modèle, référence
+Model, reference
+Modelo, referencia
+Modell, Referenz
+Modello, referenza
+
+Marque
+Brand
+Marca
+Marke
+Marca
+
+Toutes
+All
+Todas
+Alle
+Tutte
+
+Style
+Style
+Estilo
+Stil
+Stile
+
+Tous
+All
+Todos
+Alle
+Tutti
+
+Mouvement
+Movement
+Movimiento
+Uhrwerk
+Movimento
+
+Prix
+Price
+Precio
+Preis
+Prezzo
+
+Trier par
+Sort by
+Ordenar por
+Sortieren nach
+Ordina per
+
+Filtrer
+Filter
+Filtrar
+Filtern
+Filtra
+
+{0} montres
+{0} watches
+{0} relojes
+{0} Uhren
+{0} orologi
+
+1 montre
+1 watch
+1 reloj
+1 Uhr
+1 orologio
+
+0 montre
+0 watches
+0 relojes
+0 Uhren
+0 orologi
+
+Aucune montre ne correspond. <a href="/montres">Effacer les filtres</a> ou <a href="/contact">dites-nous ce que vous cherchez</a>.
+No watches match. <a href="/montres">Clear the filters</a> or <a href="/contact">tell us what you are looking for</a>.
+Ningún reloj coincide. <a href="/montres">Borre los filtros</a> o <a href="/contact">díganos qué busca</a>.
+Keine passende Uhr. <a href="/montres">Filter zurücksetzen</a> oder <a href="/contact">sagen Sie uns, was Sie suchen</a>.
+Nessun orologio corrisponde. <a href="/montres">Azzeri i filtri</a> o <a href="/contact">ci dica cosa cerca</a>.
+
+Référence
+Reference
+Referencia
+Referenz
+Referenza
+
+Année
+Year
+Año
+Jahr
+Anno
+
+Diamètre
+Diameter
+Diámetro
+Durchmesser
+Diametro
+
+Étanchéité d’origine
+Original water resistance
+Estanqueidad original
+Ursprüngliche Wasserdichtigkeit
+Impermeabilità originale
+
+Cadran
+Dial
+Esfera
+Zifferblatt
+Quadrante
+
+Bracelet
+Strap
+Correa
+Armband
+Cinturino
+
+État
+Condition
+Estado
+Zustand
+Stato
+
+Boîte
+Box
+Caja original
+Box
+Scatola
+
+Papiers
+Papers
+Papeles
+Papiere
+Documenti
+
+Oui
+Yes
+Sí
+Ja
+Sì
+
+Non
+No
+No
+Nein
+No
+
+{0} d’occasion, {1}.
+Pre-owned {0}, {1}.
+{0} de segunda mano, {1}.
+{0} gebraucht, {1}.
+{0} di seconda mano, {1}.
+
+Modèle 3D d’illustration
+Illustrative 3D model
+Modelo 3D ilustrativo
+3D-Modell zur Veranschaulichung
+Modello 3D illustrativo
+
+Modèle 3D d’illustration, à faire tourner. Ce n’est pas une photo de la montre vendue.
+Illustrative 3D model you can rotate. This is not a photo of the watch for sale.
+Modelo 3D ilustrativo que puede girar. No es una foto del reloj en venta.
+Drehbares 3D-Modell zur Veranschaulichung. Es ist kein Foto der angebotenen Uhr.
+Modello 3D illustrativo da ruotare. Non è una foto dell’orologio in vendita.
+
+Cette montre est vendue. <a href="/contact">Dites-nous si vous cherchez la même</a>.
+This watch has been sold. <a href="/contact">Tell us if you want one like it</a>.
+Este reloj está vendido. <a href="/contact">Díganos si busca uno igual</a>.
+Diese Uhr ist verkauft. <a href="/contact">Sagen Sie uns, ob Sie die gleiche suchen</a>.
+Questo orologio è venduto. <a href="/contact">Ci dica se ne cerca uno uguale</a>.
+
+Cette montre vous plaît ?
+Do you like this watch?
+¿Le gusta este reloj?
+Gefällt Ihnen diese Uhr?
+Le piace questo orologio?
+
+Elle est réservée, mais tout n’est pas joué
+It is reserved, but it could still be yours
+Está reservado, pero aún hay opciones
+Sie ist reserviert, aber noch nicht verkauft
+È riservato, ma non è detta l’ultima parola
+
+Laissez vos coordonnées. Nous vous répondons pour convenir du paiement et de la remise. Rien n’est payé en ligne.
+Leave your details. We will get back to you to arrange payment and handover. Nothing is paid online.
+Deje sus datos. Le responderemos para acordar el pago y la entrega. No se paga nada en línea.
+Hinterlassen Sie Ihre Kontaktdaten. Wir melden uns, um Zahlung und Übergabe zu vereinbaren. Online wird nichts bezahlt.
+Lasci i suoi dati. La ricontatteremo per concordare pagamento e consegna. Non si paga nulla online.
+
+Laissez vos coordonnées : nous vous écrirons si elle redevient disponible.
+Leave your details: we will write to you if it becomes available again.
+Deje sus datos: le escribiremos si vuelve a estar disponible.
+Hinterlassen Sie Ihre Kontaktdaten: Wir schreiben Ihnen, falls sie wieder verfügbar ist.
+Lasci i suoi dati: le scriveremo se torna disponibile.
+
+Votre message
+Your message
+Su mensaje
+Ihre Nachricht
+Il suo messaggio
+
+Une question, ou le mode de remise souhaité.
+A question, or how you would like to receive it.
+Una pregunta, o la forma de entrega que prefiere.
+Eine Frage oder die gewünschte Art der Übergabe.
+Una domanda, o la modalità di consegna preferita.
+
+Demander cette montre
+Request this watch
+Solicitar este reloj
+Diese Uhr anfragen
+Richiedi questo orologio
+
+Me prévenir
+Notify me
+Avisarme
+Benachrichtigen
+Avvisami
+
+Proposez votre montre d’occasion sur photos et recevez une offre.
+Send photos of your pre-owned watch and get an offer.
+Envíe fotos de su reloj de segunda mano y reciba una oferta.
+Senden Sie Fotos Ihrer gebrauchten Uhr und erhalten Sie ein Angebot.
+Invii le foto del suo orologio usato e riceva un’offerta.
+
+Proposez votre montre
+Offer us your watch
+Ofrézcanos su reloj
+Bieten Sie uns Ihre Uhr an
+Ci proponga il suo orologio
+
+Remplissez ce que vous savez. Une référence manquante ou une montre en panne ne sont pas un problème.
+Fill in what you know. A missing reference or a watch that doesn’t run is not a problem.
+Rellene lo que sepa. Que falte la referencia o que el reloj no funcione no es un problema.
+Füllen Sie aus, was Sie wissen. Eine fehlende Referenz oder eine defekte Uhr ist kein Problem.
+Compili ciò che sa. Una referenza mancante o un orologio guasto non sono un problema.
+
+La montre
+The watch
+El reloj
+Die Uhr
+L’orologio
+
+Modèle
+Model
+Modelo
+Modell
+Modello
+
+Ce qui est écrit sur le cadran suffit.
+What is written on the dial is enough.
+Basta con lo que pone en la esfera.
+Was auf dem Zifferblatt steht, genügt.
+Basta ciò che è scritto sul quadrante.
+
+Souvent au dos du boîtier ou sur les papiers.
+Often on the case back or in the papers.
+Suele estar en el fondo de la caja o en los papeles.
+Oft auf dem Gehäuseboden oder in den Papieren.
+Spesso sul fondello o sui documenti.
+
+Année d’achat ou de fabrication
+Year of purchase or manufacture
+Año de compra o de fabricación
+Kauf- oder Herstellungsjahr
+Anno di acquisto o di fabbricazione
+
+2018, ou vers 1970
+2018, or around 1970
+2018, o hacia 1970
+2018 oder um 1970
+2018, o circa 1970
+
+Prix souhaité en euros
+Asking price in euros
+Precio deseado en euros
+Wunschpreis in Euro
+Prezzo desiderato in euro
+
+J’ai la boîte
+I have the box
+Tengo la caja original
+Ich habe die Box
+Ho la scatola
+
+J’ai les papiers
+I have the papers
+Tengo los papeles
+Ich habe die Papiere
+Ho i documenti
+
+Détails utiles
+Useful details
+Detalles útiles
+Nützliche Angaben
+Dettagli utili
+
+Rayures, réparations, dernière révision, histoire de la montre.
+Scratches, repairs, last service, history of the watch.
+Arañazos, reparaciones, última revisión, historia del reloj.
+Kratzer, Reparaturen, letzte Revision, Geschichte der Uhr.
+Graffi, riparazioni, ultima revisione, storia dell’orologio.
+
+Jusqu’à 6 : cadran, dos, bracelet, défauts. Elles sont réduites avant l’envoi.
+Up to 6: dial, back, strap, flaws. They are resized before sending.
+Hasta 6: esfera, fondo, correa, defectos. Se reducen antes del envío.
+Bis zu 6: Zifferblatt, Rückseite, Armband, Mängel. Sie werden vor dem Senden verkleinert.
+Fino a 6: quadrante, fondello, cinturino, difetti. Vengono ridotte prima dell’invio.
+
+Vos coordonnées
+Your details
+Sus datos
+Ihre Kontaktdaten
+I suoi dati
+
+Envoyer ma proposition
+Send my submission
+Enviar mi propuesta
+Uhr anbieten
+Invia la mia proposta
+
+Saisissez le code reçu à l’envoi de votre proposition.
+Enter the code you received when you submitted your watch.
+Introduzca el código que recibió al enviar su propuesta.
+Geben Sie den Code ein, den Sie beim Absenden erhalten haben.
+Inserisca il codice ricevuto all’invio della proposta.
+
+Code de suivi
+Tracking code
+Código de seguimiento
+Statuscode
+Codice di riferimento
+
+Voir ma proposition
+View my submission
+Ver mi propuesta
+Status ansehen
+Vedi la mia proposta
+
+Proposition envoyée. Gardez bien cette page : son adresse est votre lien de suivi.
+Submission sent. Keep this page: its address is your tracking link.
+Propuesta enviada. Conserve esta página: su dirección es su enlace de seguimiento.
+Gesendet. Speichern Sie diese Seite: Ihre Adresse ist Ihr persönlicher Statuslink.
+Proposta inviata. Conservi questa pagina: il suo indirizzo è il link per seguirla.
+
+Proposition du {0}
+Submitted on {0}
+Propuesta del {0}
+Eingereicht am {0}
+Proposta del {0}
+
+Copier le lien
+Copy link
+Copiar enlace
+Link kopieren
+Copia il link
+
+En cours d’étude
+Under review
+En estudio
+In Prüfung
+In valutazione
+
+Nous regardons votre montre. Notre réponse s’affichera ici.
+We are looking at your watch. Our answer will appear here.
+Estamos estudiando su reloj. Nuestra respuesta aparecerá aquí.
+Wir sehen uns Ihre Uhr an. Unsere Antwort erscheint hier.
+Stiamo valutando il suo orologio. La nostra risposta apparirà qui.
+
+Notre offre : {0}
+Our offer: {0}
+Nuestra oferta: {0}
+Unser Angebot: {0}
+La nostra offerta: {0}
+
+Sous réserve que la montre corresponde à la description. Après votre accord, nous vous contactons pour organiser la remise et le paiement.
+Provided the watch matches its description. Once you accept, we will contact you to arrange handover and payment.
+Siempre que el reloj corresponda a la descripción. Tras su aceptación, le contactaremos para organizar la entrega y el pago.
+Vorausgesetzt, die Uhr entspricht der Beschreibung. Nach Ihrer Zusage melden wir uns, um Übergabe und Zahlung zu vereinbaren.
+A condizione che l’orologio corrisponda alla descrizione. Dopo il suo assenso la contatteremo per organizzare consegna e pagamento.
+
+Accepter {0}
+Accept {0}
+Aceptar {0}
+{0} annehmen
+Accetta {0}
+
+Refuser
+Decline
+Rechazar
+Ablehnen
+Rifiuta
+
+Offre acceptée : {0}
+Offer accepted: {0}
+Oferta aceptada: {0}
+Angebot angenommen: {0}
+Offerta accettata: {0}
+
+Merci. Nous vous contactons pour organiser la remise et le paiement.
+Thank you. We will contact you to arrange handover and payment.
+Gracias. Le contactaremos para organizar la entrega y el pago.
+Vielen Dank. Wir melden uns, um Übergabe und Zahlung zu vereinbaren.
+Grazie. La contatteremo per organizzare consegna e pagamento.
+
+Offre refusée
+Offer declined
+Oferta rechazada
+Angebot abgelehnt
+Offerta rifiutata
+
+C’est noté. Si vous changez d’avis, <a href="/contact">écrivez-nous</a>.
+Noted. If you change your mind, <a href="/contact">write to us</a>.
+Tomamos nota. Si cambia de opinión, <a href="/contact">escríbanos</a>.
+Verstanden. Falls Sie es sich anders überlegen, <a href="/contact">schreiben Sie uns</a>.
+Ne prendiamo nota. Se cambia idea, <a href="/contact">ci scriva</a>.
+
+Nous ne rachetons pas cette montre
+We are not buying this watch
+No compramos este reloj
+Wir kaufen diese Uhr nicht an
+Non acquistiamo questo orologio
+
+Merci de nous l’avoir proposée.
+Thank you for offering it to us.
+Gracias por ofrecérnoslo.
+Danke, dass Sie sie uns angeboten haben.
+Grazie per avercelo proposto.
+
+Vente conclue
+Sale completed
+Venta cerrada
+Verkauf abgeschlossen
+Vendita conclusa
+
+Merci pour votre confiance.
+Thank you for your trust.
+Gracias por su confianza.
+Vielen Dank für Ihr Vertrauen.
+Grazie per la fiducia.
+
+Suivi de proposition
+Submission status
+Seguimiento de propuesta
+Status Ihres Angebots
+Stato della proposta
+
+Choisir sa montre
+Choosing a watch
+Elegir un reloj
+Eine Uhr auswählen
+Scegliere un orologio
+
+Quatre questions pour savoir quelle montre d’occasion choisir.
+Four questions to find out which pre-owned watch to choose.
+Cuatro preguntas para saber qué reloj de segunda mano elegir.
+Vier Fragen, um die passende gebrauchte Uhr zu finden.
+Quattro domande per capire quale orologio di seconda mano scegliere.
+
+Quelle montre pour vous ?
+Which watch is right for you?
+¿Qué reloj es para usted?
+Welche Uhr passt zu Ihnen?
+Quale orologio fa per lei?
+
+Quel budget ?
+What is your budget?
+¿Qué presupuesto?
+Welches Budget?
+Quale budget?
+
+Jusqu’à {0}
+Up to {0}
+Hasta {0}
+Bis {0}
+Fino a {0}
+
+Pas de limite fixée
+No set limit
+Sin límite fijo
+Kein festes Limit
+Nessun limite fissato
+
+Pour quels moments ?
+For which occasions?
+¿Para qué momentos?
+Für welche Anlässe?
+Per quali momenti?
+
+Tous les jours
+Every day
+Todos los días
+Jeden Tag
+Tutti i giorni
+
+Bureau et cérémonies
+Office and formal events
+Oficina y ceremonias
+Büro und festliche Anlässe
+Ufficio e cerimonie
+
+Sport, mer et piscine
+Sport, sea and pool
+Deporte, mar y piscina
+Sport, Meer und Schwimmbad
+Sport, mare e piscina
+
+Pour le plaisir de la mécanique
+For the love of mechanics
+Por el placer de la mecánica
+Aus Freude an der Mechanik
+Per il piacere della meccanica
+
+Quel entretien vous convient ?
+How much upkeep suits you?
+¿Qué mantenimiento le conviene?
+Welcher Pflegeaufwand passt Ihnen?
+Quanta manutenzione le va bene?
+
+Le moins possible
+As little as possible
+El mínimo posible
+So wenig wie möglich
+Il meno possibile
+
+Mécanique, sans la remonter
+Mechanical, without winding it
+Mecánico, sin darle cuerda
+Mechanisch, ohne Aufziehen
+Meccanico, senza caricarlo
+
+La remonter me plaît
+I enjoy winding it
+Me gusta darle cuerda
+Ich ziehe sie gern auf
+Mi piace caricarlo
+
+Peu importe
+No preference
+Me da igual
+Egal
+Non importa
+
+Votre tour de poignet ?
+Your wrist size?
+¿Su contorno de muñeca?
+Ihr Handgelenkumfang?
+La circonferenza del suo polso?
+
+Moins de 16 cm
+Under 16 cm
+Menos de 16 cm
+Unter 16 cm
+Meno di 16 cm
+
+16 à 17,5 cm
+16 to 17.5 cm
+De 16 a 17,5 cm
+16 bis 17,5 cm
+Da 16 a 17,5 cm
+
+17,5 à 19 cm
+17.5 to 19 cm
+De 17,5 a 19 cm
+17,5 bis 19 cm
+Da 17,5 a 19 cm
+
+Plus de 19 cm
+Over 19 cm
+Más de 19 cm
+Über 19 cm
+Più di 19 cm
+
+Je ne sais pas
+I don’t know
+No lo sé
+Ich weiß es nicht
+Non lo so
+
+Cherchez une montre sport, terrain ou plongée, étanche à 50 m au moins.
+Look for a sports, field or dive watch, water resistant to at least 50 m.
+Busque un reloj deportivo, de campo o de buceo, estanco a 50 m como mínimo.
+Suchen Sie eine Sport-, Field- oder Taucheruhr, wasserdicht bis mindestens 50 m.
+Cerchi un orologio sportivo, da campo o subacqueo, impermeabile ad almeno 50 m.
+
+Cherchez une montre habillée, assez fine pour passer sous une manche.
+Look for a dress watch, slim enough to slide under a cuff.
+Busque un reloj de vestir, lo bastante fino para caber bajo la manga.
+Suchen Sie eine elegante Uhr, flach genug für die Manschette.
+Cerchi un orologio elegante, abbastanza sottile da passare sotto il polsino.
+
+Cherchez une étanchéité de 100 m au moins, contrôlée avant de nager avec.
+Look for water resistance of at least 100 m, tested before you swim with it.
+Busque una estanqueidad de 100 m como mínimo, comprobada antes de nadar con él.
+Achten Sie auf mindestens 100 m Wasserdichtigkeit, geprüft vor dem Schwimmen.
+Cerchi un’impermeabilità di almeno 100 m, controllata prima di nuotare.
+
+Cherchez un calibre mécanique, plutôt un chronographe ou une montre à remontage manuel.
+Look for a mechanical calibre, ideally a chronograph or a hand-wound watch.
+Busque un calibre mecánico, preferiblemente un cronógrafo o un reloj de cuerda manual.
+Suchen Sie ein mechanisches Kaliber, am besten einen Chronographen oder eine Uhr mit Handaufzug.
+Cerchi un calibro meccanico, meglio un cronografo o un orologio a carica manuale.
+
+Prenez un quartz : une pile à changer tous les deux à cinq ans, et l’heure reste juste.
+Go for quartz: a battery to change every two to five years, and the time stays accurate.
+Elija un cuarzo: una pila cada dos a cinco años y la hora siempre exacta.
+Nehmen Sie eine Quarzuhr: alle zwei bis fünf Jahre eine neue Batterie, und die Zeit bleibt genau.
+Scelga un quarzo: una pila da cambiare ogni due-cinque anni e l’ora resta precisa.
+
+Prenez une automatique : elle se remonte en la portant. Prévoyez une révision de temps en temps.
+Go for an automatic: it winds itself as you wear it. Plan for a service from time to time.
+Elija un automático: se carga al llevarlo puesto. Prevea una revisión de vez en cuando.
+Nehmen Sie eine Automatikuhr: Sie zieht sich beim Tragen auf. Planen Sie ab und zu eine Revision ein.
+Scelga un automatico: si carica indossandolo. Preveda una revisione di tanto in tanto.
+
+Prenez un remontage manuel : quelques tours de couronne, souvent chaque jour. Prévoyez une révision de temps en temps.
+Go for a hand-wound watch: a few turns of the crown, often every day. Plan for a service from time to time.
+Elija uno de cuerda manual: unas vueltas de corona, a menudo cada día. Prevea una revisión de vez en cuando.
+Nehmen Sie eine Uhr mit Handaufzug: ein paar Umdrehungen der Krone, oft täglich. Planen Sie ab und zu eine Revision ein.
+Scelga una carica manuale: qualche giro di corona, spesso ogni giorno. Preveda una revisione di tanto in tanto.
+
+Le mouvement vous est égal : regardez d’abord le style et la taille.
+The movement doesn’t matter to you: look at style and size first.
+El movimiento le da igual: fíjese primero en el estilo y el tamaño.
+Das Uhrwerk ist Ihnen egal: Achten Sie zuerst auf Stil und Größe.
+Il movimento le è indifferente: guardi prima lo stile e la misura.
+
+Visez un boîtier de {0} à {1} mm. C’est un repère : la longueur entre les cornes compte autant.
+Aim for a case of {0} to {1} mm. This is a guide: the lug-to-lug length matters just as much.
+Busque una caja de {0} a {1} mm. Es una referencia: la longitud entre asas importa igual.
+Achten Sie auf ein Gehäuse von {0} bis {1} mm. Das ist ein Richtwert: Der Abstand zwischen den Hörnern zählt genauso.
+Punti a una cassa da {0} a {1} mm. È un riferimento: la distanza tra le anse conta altrettanto.
+
+Mesurez votre poignet avec un ruban, juste au-dessus de l’os. Entre 36 et 40 mm, un boîtier va à la plupart des poignets.
+Measure your wrist with a tape, just above the bone. A case between 36 and 40 mm suits most wrists.
+Mida su muñeca con una cinta, justo por encima del hueso. Una caja de entre 36 y 40 mm va bien en la mayoría de las muñecas.
+Messen Sie Ihr Handgelenk mit einem Maßband, knapp über dem Knochen. Ein Gehäuse zwischen 36 und 40 mm passt an die meisten Handgelenke.
+Misuri il polso con un metro, appena sopra l’osso. Una cassa tra 36 e 40 mm va bene per la maggior parte dei polsi.
+
+À ce budget, demandez la date de la dernière révision : la refaire peut coûter une bonne part du prix de la montre.
+At this budget, ask when it was last serviced: a new service can cost a good part of the watch’s price.
+Con este presupuesto, pregunte la fecha de la última revisión: hacerla de nuevo puede costar buena parte del precio del reloj.
+Fragen Sie bei diesem Budget nach der letzten Revision: Eine neue kann einen guten Teil des Uhrenpreises kosten.
+Con questo budget, chieda la data dell’ultima revisione: rifarla può costare buona parte del prezzo dell’orologio.
+
+dépasse votre budget de {0}
+{0} over your budget
+supera su presupuesto en {0}
+{0} über Ihrem Budget
+supera il suo budget di {0}
+
+style {0} adapté à cet usage
+{0} style suits this use
+estilo {0} adecuado para este uso
+Stil passt zu diesem Anlass: {0}
+stile {0} adatto a questo uso
+
+étanche à {0} m
+water resistant to {0} m
+estanco a {0} m
+wasserdicht bis {0} m
+impermeabile a {0} m
+
+étanchéité limitée à {0} m
+water resistance limited to {0} m
+estanqueidad limitada a {0} m
+nur bis {0} m wasserdicht
+impermeabilità limitata a {0} m
+
+étanchéité non garantie : à garder loin de l’eau
+water resistance not guaranteed: keep away from water
+estanqueidad no garantizada: manténgalo lejos del agua
+Wasserdichtigkeit nicht garantiert: von Wasser fernhalten
+impermeabilità non garantita: tenere lontano dall’acqua
+
+mouvement à quartz, donc sans mécanique à admirer
+quartz movement, so no mechanics to admire
+movimiento de cuarzo, sin mecánica que admirar
+Quarzwerk, also keine Mechanik zum Bewundern
+movimento al quarzo, quindi niente meccanica da ammirare
+
+quartz, presque sans entretien
+quartz, almost maintenance-free
+cuarzo, casi sin mantenimiento
+Quarz, fast wartungsfrei
+quarzo, quasi senza manutenzione
+
+se remonte en la portant
+winds itself as you wear it
+se carga al llevarlo puesto
+zieht sich beim Tragen auf
+si carica indossandolo
+
+se remonte à la main
+wound by hand
+se carga a mano
+wird von Hand aufgezogen
+si carica a mano
+
+mouvement {0}
+movement: {0}
+movimiento {0}
+Uhrwerk: {0}
+movimento {0}
+
+non précisé
+not specified
+sin especificar
+nicht angegeben
+non precisato
+
+{0} mm, bonne taille pour votre poignet
+{0} mm, a good size for your wrist
+{0} mm, buen tamaño para su muñeca
+{0} mm, gute Größe für Ihr Handgelenk
+{0} mm, misura giusta per il suo polso
+
+{0} mm, plutôt petite pour votre poignet
+{0} mm, rather small for your wrist
+{0} mm, algo pequeño para su muñeca
+{0} mm, eher klein für Ihr Handgelenk
+{0} mm, piuttosto piccolo per il suo polso
+
+{0} mm, plutôt grande pour votre poignet
+{0} mm, rather large for your wrist
+{0} mm, algo grande para su muñeca
+{0} mm, eher groß für Ihr Handgelenk
+{0} mm, piuttosto grande per il suo polso
+
+Mettre à jour
+Update
+Actualizar
+Aktualisieren
+Aggiorna
+
+Voir mes conseils
+See my advice
+Ver mis consejos
+Meine Empfehlungen ansehen
+Vedi i miei consigli
+
+Ce qu’on vous conseille
+What we recommend
+Lo que le recomendamos
+Unsere Empfehlung
+Cosa le consigliamo
+
+Dans les montres en vente
+Among the watches for sale
+Entre los relojes en venta
+Unter den angebotenen Uhren
+Tra gli orologi in vendita
+
+Rien d’assez proche en ce moment. Laissez vos coordonnées ci-dessous : nous pouvons chercher pour vous.
+Nothing close enough right now. Leave your details below: we can search for you.
+Nada lo bastante parecido por ahora. Deje sus datos más abajo: podemos buscar por usted.
+Derzeit nichts Passendes. Hinterlassen Sie unten Ihre Kontaktdaten: Wir können für Sie suchen.
+Niente di abbastanza vicino al momento. Lasci i suoi dati qui sotto: possiamo cercare per lei.
+
+Demander un avis personnel
+Ask for personal advice
+Pedir un consejo personal
+Persönliche Beratung anfragen
+Chieda un parere personale
+
+Vos réponses sont jointes à votre message.
+Your answers are attached to your message.
+Sus respuestas se adjuntan a su mensaje.
+Ihre Antworten werden Ihrer Nachricht beigefügt.
+Le sue risposte sono allegate al messaggio.
+
+Ce que vous avez en tête
+What you have in mind
+Lo que tiene en mente
+Was Sie sich vorstellen
+Cosa ha in mente
+
+Des modèles qui vous plaisent, une occasion particulière, un cadeau.
+Models you like, a special occasion, a gift.
+Modelos que le gustan, una ocasión especial, un regalo.
+Modelle, die Ihnen gefallen, ein besonderer Anlass, ein Geschenk.
+Modelli che le piacciono, un’occasione speciale, un regalo.
+
+Envoyer ma demande
+Send my request
+Enviar mi solicitud
+Anfrage senden
+Invia la mia richiesta
+
+Les bases avant d’acheter d’occasion
+The basics before buying pre-owned
+Lo básico antes de comprar de segunda mano
+Grundwissen vor dem Gebrauchtkauf
+Le basi prima di comprare usato
+
+Quartz, automatique ou manuel ?
+Quartz, automatic or hand-wound?
+¿Cuarzo, automático o manual?
+Quarz, Automatik oder Handaufzug?
+Quarzo, automatico o manuale?
+
+Un quartz fonctionne sur pile et reste très précis. Une automatique se remonte avec les mouvements du bras. Une manuelle se remonte à la couronne. Les deux dernières dérivent de quelques secondes par jour et demandent une révision périodique.
+A quartz watch runs on a battery and stays very accurate. An automatic winds itself with the movements of your arm. A hand-wound watch is wound at the crown. The last two drift by a few seconds a day and need periodic servicing.
+Un cuarzo funciona con pila y es muy preciso. Un automático se carga con los movimientos del brazo. Uno manual se carga con la corona. Los dos últimos se desvían unos segundos al día y necesitan una revisión periódica.
+Eine Quarzuhr läuft mit Batterie und bleibt sehr genau. Eine Automatikuhr zieht sich durch die Armbewegungen auf. Eine Handaufzugsuhr wird an der Krone aufgezogen. Die beiden letzten weichen täglich um einige Sekunden ab und brauchen regelmäßig eine Revision.
+Un quarzo funziona a pila e resta molto preciso. Un automatico si carica con i movimenti del braccio. Un manuale si carica dalla corona. Gli ultimi due scartano di qualche secondo al giorno e richiedono una revisione periodica.
+
+Que veut dire « étanche à 50 m » ?
+What does “water resistant to 50 m” mean?
+¿Qué significa «estanco a 50 m»?
+Was bedeutet „wasserdicht bis 50 m“?
+Cosa significa «impermeabile a 50 m»?
+
+C’est une pression de test, pas une profondeur. 30 m : éclaboussures. 50 m : baignade calme. 100 m : natation. 200 m : plongée. Les joints vieillissent : sur une occasion, faites contrôler l’étanchéité avant de l’immerger.
+It is a test pressure, not a depth. 30 m: splashes. 50 m: gentle bathing. 100 m: swimming. 200 m: diving. Seals age: on a pre-owned watch, have the water resistance tested before putting it in water.
+Es una presión de prueba, no una profundidad. 30 m: salpicaduras. 50 m: baño tranquilo. 100 m: natación. 200 m: buceo. Las juntas envejecen: en un reloj usado, haga comprobar la estanqueidad antes de sumergirlo.
+Es ist ein Prüfdruck, keine Tauchtiefe. 30 m: Spritzwasser. 50 m: ruhiges Baden. 100 m: Schwimmen. 200 m: Tauchen. Dichtungen altern: Lassen Sie eine gebrauchte Uhr prüfen, bevor sie ins Wasser kommt.
+È una pressione di prova, non una profondità. 30 m: schizzi. 50 m: bagno tranquillo. 100 m: nuoto. 200 m: immersione. Le guarnizioni invecchiano: su un usato, faccia controllare l’impermeabilità prima di immergerlo.
+
+Boîte et papiers, est-ce important ?
+Do the box and papers matter?
+¿Importan la caja original y los papeles?
+Sind Box und Papiere wichtig?
+Scatola e documenti sono importanti?
+
+Ils facilitent la revente et aident à confirmer l’origine, surtout sur les modèles chers. Leur absence fait baisser le prix, sans rien dire de l’état de la montre.
+They make resale easier and help confirm the origin, especially on expensive models. Without them the price is lower, but that says nothing about the condition of the watch.
+Facilitan la reventa y ayudan a confirmar el origen, sobre todo en modelos caros. Su ausencia baja el precio, sin decir nada del estado del reloj.
+Sie erleichtern den Wiederverkauf und helfen, die Herkunft zu bestätigen, vor allem bei teuren Modellen. Fehlen sie, sinkt der Preis, was aber nichts über den Zustand der Uhr aussagt.
+Facilitano la rivendita e aiutano a confermare l’origine, soprattutto sui modelli costosi. La loro assenza abbassa il prezzo, senza dire nulla sullo stato dell’orologio.
+
+Que vérifier sur une occasion ?
+What should you check on a pre-owned watch?
+¿Qué comprobar en un reloj usado?
+Was sollte man bei einer gebrauchten Uhr prüfen?
+Cosa controllare su un usato?
+
+Le numéro de série et sa cohérence avec le modèle, la date de la dernière révision, un boîtier trop poli aux arêtes arrondies, et les pièces remplacées (cadran, aiguilles, lunette).
+The serial number and whether it matches the model, the date of the last service, an over-polished case with rounded edges, and replaced parts (dial, hands, bezel).
+El número de serie y su coherencia con el modelo, la fecha de la última revisión, una caja demasiado pulida con aristas redondeadas y las piezas sustituidas (esfera, agujas, bisel).
+Die Seriennummer und ob sie zum Modell passt, das Datum der letzten Revision, ein überpoliertes Gehäuse mit runden Kanten und ersetzte Teile (Zifferblatt, Zeiger, Lünette).
+Il numero di serie e la sua coerenza con il modello, la data dell’ultima revisione, una cassa troppo lucidata con spigoli arrotondati e i pezzi sostituiti (quadrante, lancette, lunetta).
+
+Une question, une montre que vous cherchez ?
+A question, a watch you are looking for?
+¿Una pregunta, un reloj que busca?
+Eine Frage oder eine Uhr, die Sie suchen?
+Una domanda, un orologio che cerca?
+
+Vous pouvez aussi appeler le {0}.
+You can also call {0}.
+También puede llamar al {0}.
+Sie können auch anrufen: {0}.
+Può anche chiamare il {0}.
+
+Envoyer
+Send
+Enviar
+Senden
+Invia
+
+Message envoyé
+Message sent
+Mensaje enviado
+Nachricht gesendet
+Messaggio inviato
+
+C’est envoyé
+Sent
+Enviado
+Gesendet
+Inviato
+
+Nous vous répondrons par e-mail ou par téléphone.
+We will reply by email or phone.
+Le responderemos por correo electrónico o por teléfono.
+Wir antworten Ihnen per E-Mail oder Telefon.
+Le risponderemo via e-mail o per telefono.
+
+à compléter
+to be completed
+por completar
+zu ergänzen
+da completare
+
+Éditeur du site
+Site publisher
+Editor del sitio
+Betreiber der Website
+Editore del sito
+
+Adresse : {0}
+Address: {0}
+Dirección: {0}
+Adresse: {0}
+Indirizzo: {0}
+
+SIRET : {0}
+SIRET (French business number): {0}
+SIRET (n.º de empresa francés): {0}
+SIRET (französische Unternehmensnummer): {0}
+SIRET (numero d’impresa francese): {0}
+
+E-mail : {0}
+Email: {0}
+Correo electrónico: {0}
+E-Mail: {0}
+E-mail: {0}
+
+Téléphone : {0}
+Phone: {0}
+Teléfono: {0}
+Telefon: {0}
+Telefono: {0}
+
+Hébergeur
+Hosting provider
+Alojamiento web
+Hosting-Anbieter
+Fornitore di hosting
+
+Vos données
+Your data
+Sus datos personales
+Ihre Daten
+I suoi dati personali
+
+Les formulaires enregistrent ce que vous y écrivez : nom, e-mail, téléphone si vous le donnez, message, description et photos de votre montre, ainsi que la langue choisie sur le site. Ces informations servent à répondre à votre demande et à étudier votre proposition. Elles ne sont ni vendues ni utilisées pour de la publicité.
+The forms record what you write in them: name, email, phone if you give it, message, description and photos of your watch, as well as the language chosen on the site. This information is used to answer your request and assess your submission. It is neither sold nor used for advertising.
+Los formularios registran lo que escribe en ellos: nombre, correo electrónico, teléfono si lo facilita, mensaje, descripción y fotos de su reloj, así como el idioma elegido en el sitio. Esta información sirve para responder a su solicitud y estudiar su propuesta. No se vende ni se usa con fines publicitarios.
+Die Formulare speichern, was Sie eintragen: Name, E-Mail, Telefon falls angegeben, Nachricht, Beschreibung und Fotos Ihrer Uhr sowie die auf der Website gewählte Sprache. Diese Angaben dienen dazu, Ihre Anfrage zu beantworten und Ihre Uhr zu prüfen. Sie werden weder verkauft noch für Werbung genutzt.
+I moduli registrano ciò che vi scrive: nome, e-mail, telefono se lo fornisce, messaggio, descrizione e foto del suo orologio, e la lingua scelta sul sito. Queste informazioni servono a rispondere alla sua richiesta e a valutare la sua proposta. Non vengono vendute né usate per pubblicità.
+
+Vous pouvez demander à les consulter, les corriger ou les supprimer en <a href="/contact">nous écrivant</a>. En cas de désaccord, vous pouvez saisir la CNIL.
+You can ask to see, correct or delete it by <a href="/contact">writing to us</a>. If you disagree with our handling, you can contact the CNIL, the French data protection authority.
+Puede pedir consultarla, corregirla o eliminarla <a href="/contact">escribiéndonos</a>. En caso de desacuerdo, puede acudir a la CNIL, la autoridad francesa de protección de datos.
+Sie können Auskunft, Berichtigung oder Löschung verlangen, indem Sie <a href="/contact">uns schreiben</a>. Bei Unstimmigkeiten können Sie sich an die CNIL, die französische Datenschutzbehörde, wenden.
+Può chiedere di consultarle, correggerle o eliminarle <a href="/contact">scrivendoci</a>. In caso di disaccordo può rivolgersi alla CNIL, l’autorità francese per la protezione dei dati.
+
+Le site n’utilise ni publicité ni mesure d’audience. Aucun cookie n’est déposé pendant votre visite. Si vous choisissez une langue ou un mode clair ou sombre, ce choix est gardé dans votre navigateur et ne nous est pas transmis.
+The site uses neither advertising nor audience tracking. No cookies are set during your visit. If you choose a language or light or dark mode, that choice is kept in your browser and is not sent to us.
+El sitio no usa publicidad ni medición de audiencia. No se instala ninguna cookie durante su visita. Si elige un idioma o el modo claro u oscuro, esa elección se guarda en su navegador y no se nos transmite.
+Die Website nutzt weder Werbung noch Besucherstatistik. Bei Ihrem Besuch werden keine Cookies gesetzt. Wenn Sie eine Sprache oder den hellen oder dunklen Modus wählen, wird diese Wahl in Ihrem Browser gespeichert und nicht an uns übermittelt.
+Il sito non usa pubblicità né statistiche sui visitatori. Nessun cookie viene installato durante la visita. Se sceglie una lingua o la modalità chiara o scura, la scelta resta nel suo browser e non ci viene trasmessa.
+
+La version française de cette page fait foi.
+The French version of this page prevails.
+La versión francesa de esta página es la que prevalece.
+Maßgeblich ist die französische Fassung dieser Seite.
+Fa fede la versione francese di questa pagina.
+
+Page introuvable
+Page not found
+Página no encontrada
+Seite nicht gefunden
+Pagina non trovata
+
+Le lien est peut-être ancien, ou la montre a été retirée.
+The link may be out of date, or the watch has been removed.
+Puede que el enlace sea antiguo o que el reloj se haya retirado.
+Der Link ist vielleicht veraltet, oder die Uhr wurde entfernt.
+Il link potrebbe essere vecchio, o l’orologio è stato ritirato.
+
+Une erreur est survenue
+Something went wrong
+Se ha producido un error
+Ein Fehler ist aufgetreten
+Si è verificato un errore
+
+Action impossible
+Action not possible
+Acción no disponible
+Aktion nicht möglich
+Azione non possibile
+
+Réessayez dans un instant.
+Please try again in a moment.
+Inténtelo de nuevo en un momento.
+Versuchen Sie es gleich noch einmal.
+Riprovi tra un istante.
+
+Trop d’envois en peu de temps. Réessayez un peu plus tard.
+Too many submissions in a short time. Please try again later.
+Demasiados envíos en poco tiempo. Inténtelo más tarde.
+Zu viele Anfragen in kurzer Zeit. Versuchen Sie es später noch einmal.
+Troppi invii in poco tempo. Riprovi più tardi.
+
+Envoi trop lourd. Réduisez le nombre de photos.
+Too large to send. Use fewer photos.
+Envío demasiado grande. Reduzca el número de fotos.
+Die Sendung ist zu groß. Verwenden Sie weniger Fotos.
+Invio troppo pesante. Riduca il numero di foto.
+
+Formulaire illisible.
+The form could not be read.
+No se pudo leer el formulario.
+Das Formular konnte nicht gelesen werden.
+Modulo illeggibile.
+
+Envoi refusé : le formulaire ne vient pas de ce site.
+Submission refused: the form does not come from this site.
+Envío rechazado: el formulario no procede de este sitio.
+Abgelehnt: Das Formular stammt nicht von dieser Website.
+Invio rifiutato: il modulo non proviene da questo sito.
+
+Méthode non prise en charge.
+Method not supported.
+Método no admitido.
+Methode nicht unterstützt.
+Metodo non supportato.
+
+Indiquez votre nom.
+Enter your name.
+Indique su nombre.
+Geben Sie Ihren Namen an.
+Indichi il suo nome.
+
+Vérifiez votre adresse e-mail.
+Check your email address.
+Compruebe su correo electrónico.
+Prüfen Sie Ihre E-Mail-Adresse.
+Controlli il suo indirizzo e-mail.
+
+Cette montre vient d’être vendue.
+This watch has just been sold.
+Este reloj acaba de venderse.
+Diese Uhr wurde gerade verkauft.
+Questo orologio è appena stato venduto.
+
+Écrivez votre message.
+Write your message.
+Escriba su mensaje.
+Schreiben Sie Ihre Nachricht.
+Scriva il suo messaggio.
+
+Répondez d’abord aux quatre questions.
+Answer the four questions first.
+Responda primero a las cuatro preguntas.
+Beantworten Sie zuerst die vier Fragen.
+Risponda prima alle quattro domande.
+
+Indiquez la marque et le modèle.
+Enter the brand and model.
+Indique la marca y el modelo.
+Geben Sie Marke und Modell an.
+Indichi la marca e il modello.
+
+Indiquez l’état de la montre.
+Enter the condition of the watch.
+Indique el estado del reloj.
+Geben Sie den Zustand der Uhr an.
+Indichi lo stato dell’orologio.
+
+Prix souhaité : nombre invalide.
+Asking price: invalid number.
+Precio deseado: número no válido.
+Wunschpreis: ungültige Zahl.
+Prezzo desiderato: numero non valido.
+
+Aucune proposition ne correspond à ce code.
+No submission matches this code.
+Ninguna propuesta corresponde a este código.
+Zu diesem Code gibt es keinen Eintrag.
+Nessuna proposta corrisponde a questo codice.
+
+6 photos au maximum.
+6 photos maximum.
+6 fotos como máximo.
+Höchstens 6 Fotos.
+Massimo 6 foto.
+
+Une photo dépasse 8 Mo.
+A photo is larger than 8 MB.
+Una foto supera los 8 MB.
+Ein Foto ist größer als 8 MB.
+Una foto supera gli 8 MB.
+
+Les photos doivent être au format JPEG, PNG ou WebP.
+Photos must be in JPEG, PNG or WebP format.
+Las fotos deben estar en formato JPEG, PNG o WebP.
+Fotos müssen im Format JPEG, PNG oder WebP sein.
+Le foto devono essere in formato JPEG, PNG o WebP.
+
+Lien copié
+Link copied
+Enlace copiado
+Link kopiert
+Link copiato
+
+Copiez l’adresse de la page
+Copy the page address
+Copie la dirección de la página
+Kopieren Sie die Seitenadresse
+Copi l’indirizzo della pagina
+
+Retirer la photo {0}
+Remove photo {0}
+Quitar la foto {0}
+Foto {0} entfernen
+Rimuovi la foto {0}
+
+Préparation des photos…
+Preparing photos…
+Preparando las fotos…
+Fotos werden vorbereitet…
+Preparazione delle foto…
+
+Une photo n’a pas pu être lue : utilisez JPEG, PNG ou WebP.
+A photo could not be read: use JPEG, PNG or WebP.
+No se pudo leer una foto: use JPEG, PNG o WebP.
+Ein Foto konnte nicht gelesen werden: Verwenden Sie JPEG, PNG oder WebP.
+Una foto non è leggibile: usi JPEG, PNG o WebP.
+
+Seules les {0} premières photos sont gardées.
+Only the first {0} photos are kept.
+Solo se conservan las {0} primeras fotos.
+Nur die ersten {0} Fotos werden übernommen.
+Vengono conservate solo le prime {0} foto.
+
+Envoi…
+Sending…
+Enviando…
+Wird gesendet…
+Invio…
+
+Votre {0}
+Your {0}
+Su {0}
+Ihre {0}
+Il suo {0}
+
+Bonjour {0},
+Hello {0},
+Hola, {0}:
+Guten Tag {0},
+Buongiorno {0},
+
+Nous avons étudié votre {0}. Notre réponse est ici :
+We have assessed your {0}. Our answer is here:
+Hemos estudiado su {0}. Nuestra respuesta está aquí:
+Wir haben Ihre {0} geprüft. Unsere Antwort finden Sie hier:
+Abbiamo valutato il suo {0}. La nostra risposta è qui:
+
+Fiche d'exemple : cette montre n'est pas réellement en vente. Elle montre à quoi ressemblera une annonce.
+Sample listing: this watch is not actually for sale. It shows what a listing will look like.
+Ficha de ejemplo: este reloj no está realmente en venta. Muestra cómo será un anuncio.
+Beispielanzeige: Diese Uhr steht nicht wirklich zum Verkauf. Sie zeigt, wie eine Anzeige aussehen wird.
+Scheda di esempio: questo orologio non è realmente in vendita. Mostra come apparirà un annuncio.
+
+noir
+black
+negro
+schwarz
+nero
+
+blanc
+white
+blanco
+weiß
+bianco
+
+argent
+silver
+plateado
+silber
+argento
+
+gris
+grey
+gris
+grau
+grigio
+
+bleu
+blue
+azul
+blau
+blu
+
+vert
+green
+verde
+grün
+verde
+
+rouge
+red
+rojo
+rot
+rosso
+
+brun
+brown
+marrón
+braun
+marrone
+
+crème
+cream
+crema
+cremefarben
+crema
+
+doré
+gold-coloured
+dorado
+goldfarben
+dorato
+
+champagne
+champagne
+champán
+champagnerfarben
+champagne
+
+acier
+steel
+acero
+Stahl
+acciaio
+
+titane
+titanium
+titanio
+Titan
+titanio
+
+or
+gold
+oro
+Gold
+oro
+
+caoutchouc
+rubber
+caucho
+Kautschuk
+caucciù
+
+cuir
+leather
+cuero
+Leder
+pelle
+
+cuir noir
+black leather
+cuero negro
+schwarzes Leder
+pelle nera
+
+cuir brun
+brown leather
+cuero marrón
+braunes Leder
+pelle marrone
+
+cuir marron
+brown leather
+cuero marrón
+braunes Leder
+pelle marrone
+
+nato
+NATO
+NATO
+NATO
+NATO
+
+nato vert
+green NATO
+NATO verde
+grünes NATO-Band
+NATO verde
+
+nato noir
+black NATO
+NATO negro
+schwarzes NATO-Band
+NATO nero
+
+nato gris
+grey NATO
+NATO gris
+graues NATO-Band
+NATO grigio
