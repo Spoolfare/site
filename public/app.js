@@ -100,3 +100,35 @@ document.querySelectorAll('form[data-etapes]').forEach(f => {
   if (direct) f.addEventListener('click', e => { if (pointeur && e.target.type === 'radio') { clearTimeout(attente); attente = setTimeout(avancer, 650); } });
   montrer(i, false);
 });
+
+// Copier une liste de questions
+document.querySelectorAll('[data-copier-liste]').forEach(b => b.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText([...document.getElementById(b.dataset.copierListe).children].map(x => '- ' + x.textContent).join('\n')); b.textContent = t('Questions copiées'); } catch { b.textContent = t('Sélectionnez la liste pour la copier'); }
+}));
+
+// Essayage : montre et poignet vus de dessus, 1 unité du dessin = 1 mm
+document.querySelectorAll('[data-essayage]').forEach(z => {
+  const a = s => z.querySelector(s), ch = n => a(`[name=${n}]`), pose = (el, o) => { for (const k in o) el.setAttribute(k, o[k]); };
+  const nombre = v => v.toLocaleString(document.documentElement.lang), cx = 90, cy = 52;
+  a('[data-index]').innerHTML = Array.from({ length: 12 }, () => '<path/>').join('');
+  const dessiner = () => {
+    const [p, d, l] = ['poignet', 'diametre', 'cornes'].map(n => +ch(n).value), plat = p * 10 / 3, r = d / 2, w = d * .5, h = plat / 2;
+    pose(a('[data-bras]'), { d: `M0 ${cy - h * 1.16}C50 ${cy - h * 1.06} 62 ${cy - h} ${cx} ${cy - h}S140 ${cy - h * 1.04} 180 ${cy - h * 1.24}V${cy + h * 1.24}C140 ${cy + h * 1.04} 118 ${cy + h} ${cx} ${cy + h}S50 ${cy + h * 1.06} 0 ${cy + h * 1.16}Z` });
+    pose(a('[data-sangle]'), { x: cx - w / 2, y: cy - Math.max(h, l / 2 - 1), width: w, height: 2 * Math.max(h, l / 2 - 1), rx: 1 });
+    z.querySelectorAll('[data-corne]').forEach((c, i) => pose(c, { x: i ? cx + w / 2 - .4 : cx - w / 2 - d * .07 + .4, y: cy - l / 2, width: d * .07, height: l, rx: 1.2 }));
+    pose(a('[data-couronne]'), { x: cx + r - .5, y: cy - d * .06, width: d * .08 + .5, height: d * .12, rx: .6 });
+    pose(a('[data-boitier]'), { r }); pose(a('[data-cadran]'), { r: r * .87 });
+    a('[data-index]').childNodes.forEach((x, i) => pose(x, { d: `M${cx} ${cy - r * .78}v${r * (i % 3 ? .1 : .17)}`, transform: `rotate(${i * 30} ${cx} ${cy})` }));
+    const but = (g, q) => `M${cx} ${cy}L${cx + Math.sin(g) * r * q} ${cy - Math.cos(g) * r * q}`; pose(a('[data-aiguilles]'), { d: but(-.96, .44) + but(1.02, .66) });
+    const cote = (x, m) => `M${x - 2} ${cy - m}h4M${x} ${cy - m}V${cy + m}M${x - 2} ${cy + m}h4`;
+    pose(a('[data-cote-bras]'), { d: cote(34, h) }); pose(a('[data-cote-montre]'), { d: cote(138, l / 2) });
+    [['bras', 30, plat, 'end'], ['montre', 142, l, 'start']].forEach(([n, x, v, ancre]) => { const e = a(`[data-texte-${n}]`); pose(e, { x, y: cy + 1.8, 'text-anchor': ancre }); e.textContent = `${Math.round(v)} mm`; });
+    z.querySelectorAll('input').forEach(x => { a(`[data-val=${x.name}]`).textContent = `${nombre(+x.value)} ${x.dataset.unite}`; });
+    const q = l / plat, k = q < .75 ? 'petite' : q <= .88 ? 'juste' : q <= .95 ? 'grande' : 'trop';
+    z.querySelectorAll('[data-verdict]').forEach(x => { const non = x.dataset.verdict !== k; if (x.hidden !== non) x.hidden = non; });
+  };
+  // Changer le diamètre propose une longueur courante ; la longueur reste réglable, sans passer sous le boîtier.
+  ch('diametre').addEventListener('input', () => { ch('cornes').value = Math.round(ch('diametre').value * 1.2); });
+  ch('cornes').addEventListener('input', () => { ch('cornes').value = Math.max(+ch('cornes').value, +ch('diametre').value + 2); });
+  z.addEventListener('input', dessiner); addEventListener('pageshow', dessiner); dessiner();
+});
