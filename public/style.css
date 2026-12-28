@@ -134,3 +134,10 @@ input::file-selector-button{font:520 .94rem/1 var(--police);color:var(--encre);b
 @media(max-width:560px) and (orientation:portrait){.tete nav{gap:0 3.6vw;font-size:clamp(12px,3.75vw,17px)}}
 @media(min-width:601px) and (max-width:820px) and (orientation:landscape){.accueil .tete nav{max-width:none}.hero{padding-top:104px}}
 .oblige{color:var(--rouge);font-weight:600}.legende{margin:24px 0 0}.formulaire>.legende{margin:0}
+/* Accueil : confiance et raccourci */
+.confiance{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:auto auto;gap:9px 32px;font-size:1.02rem;font-weight:520}.confiance li{position:relative;padding-left:22px}.confiance li::before{content:"";position:absolute;left:3px;top:.36em;width:6px;height:11px;border:solid var(--bleui);border-width:0 1.8px 1.8px 0;transform:rotate(45deg)}
+.passer{position:absolute;right:var(--marge);bottom:24px;padding:9px 14px;font-size:.98rem;border-radius:var(--r);background:color-mix(in oklab,var(--blanc) 86%,transparent);text-decoration:none;color:var(--encre);transition:color .4s,background .4s}.passer::after{content:"";display:inline-block;width:7px;height:7px;margin-left:12px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-3px) rotate(45deg)}.passer:hover{text-decoration:underline}.nuit .passer{color:#fff;background:#0b1319b8}.sans3d .passer{display:none}#suite{scroll-margin-top:0}
+@media(prefers-reduced-motion:reduce){.passer{display:none}}@media(scripting:none){.passer{display:none}}
+@media(max-width:560px){.confiance{gap:6px 14px;font-size:.88rem}.confiance li{padding-left:18px}.passer{bottom:12px;font-size:.9rem}}
+@media(max-width:940px) and (orientation:landscape){.confiance{display:none}.passer{bottom:8px}}
+@media(max-width:560px){.hero .bouton.clair:not(:hover){background:color-mix(in oklab,var(--fond) 88%,transparent)}.scene:not(:has(.etape.ici)) .passer{visibility:hidden}}
