@@ -352,18 +352,6 @@ Pedir una oferta
 Angebot anfordern
 Richiedi un’offerta
 
-Vous hésitez ?
-Not sure?
-¿Tiene dudas?
-Noch unentschlossen?
-È indeciso?
-
-Quatre questions suffisent pour savoir quoi chercher. Commençons par le budget.
-Four questions are enough to know what to look for. Let’s start with the budget.
-Cuatro preguntas bastan para saber qué buscar. Empecemos por el presupuesto.
-Vier Fragen genügen, um zu wissen, wonach Sie suchen. Beginnen wir mit dem Budget.
-Bastano quattro domande per sapere cosa cercare. Cominciamo dal budget.
-
 Moins de {0}
 Under {0}
 Menos de {0}
@@ -1918,12 +1906,6 @@ Pregunta {0} de {1}
 Frage {0} von {1}
 Domanda {0} di {1}
 
-Voici ce qu’il faut chercher, d’après vos quatre réponses.
-Here is what to look for, based on your four answers.
-Esto es lo que conviene buscar, según sus cuatro respuestas.
-Darauf sollten Sie achten, ausgehend von Ihren vier Antworten.
-Ecco che cosa cercare, in base alle sue quattro risposte.
-
 Modifier
 Change
 Cambiar
@@ -1966,12 +1948,6 @@ Antes de comprar o vender
 Vor dem Kauf oder Verkauf
 Prima di comprare o vendere
 
-Qui examine les montres, quoi vérifier et quelle taille choisir.
-Who examines the watches, what to check and which size to choose.
-Quién examina los relojes, qué comprobar y qué tamaño elegir.
-Wer die Uhren prüft, worauf Sie achten sollten und welche Größe passt.
-Chi esamina gli orologi, cosa verificare e quale misura scegliere.
-
 À propos
 About
 Nosotros
@@ -2007,18 +1983,6 @@ Try a diameter on your wrist size, drawn to scale.
 Pruebe un diámetro en su muñeca, a escala.
 Probieren Sie einen Durchmesser maßstabsgetreu an Ihrem Handgelenk aus.
 Provate un diametro sul vostro polso, in scala.
-
-Qui contrôle les montres
-Who checks the watches
-Quién revisa los relojes
-Wer die Uhren prüft
-Chi controlla gli orologi
-
-Une seule personne, deux contrôles et un envoi suivi.
-One person, two checks and tracked delivery.
-Una sola persona, dos controles y un envío con seguimiento.
-Eine Person, zwei Prüfungen und ein Versand mit Sendungsverfolgung.
-Una sola persona, due controlli e una spedizione tracciata.
 
 Qui est derrière Voctra, comment les montres sont contrôlées et comment elles sont envoyées.
 Who is behind Voctra, how the watches are checked and how they are shipped.
@@ -2517,3 +2481,105 @@ Find my watch
 Encontrar mi reloj
 Meine Uhr finden
 Trova il mio orologio
+
+Cherchez une plongeuse étanche à 100 m au moins, contrôlée avant de nager avec.
+Look for a dive watch rated to at least 100 m, tested before you swim with it.
+Busque un reloj de buceo estanco a 100 m como mínimo, comprobado antes de nadar con él.
+Suchen Sie eine Taucheruhr, die mindestens bis 100 m wasserdicht ist und vor dem Schwimmen geprüft wurde.
+Cercate un subacqueo impermeabile ad almeno 100 m, controllato prima di nuotarci.
+
+Cherchez un chronographe dont les compteurs démarrent, s’arrêtent et reviennent bien à zéro.
+Look for a chronograph whose counters start, stop and reset properly.
+Busque un cronógrafo cuyos contadores arranquen, paren y vuelvan bien a cero.
+Suchen Sie einen Chronographen, dessen Zähler sauber starten, stoppen und auf null zurückspringen.
+Cercate un cronografo i cui contatori partano, si fermino e tornino bene a zero.
+
+Cherchez une montre terrain lisible d’un coup d’œil, avec de grands chiffres et un boîtier simple.
+Look for a field watch you can read at a glance, with large numerals and a simple case.
+Busque un reloj de campo que se lea de un vistazo, con números grandes y una caja sencilla.
+Suchen Sie eine Feldarmbanduhr, die sich auf einen Blick ablesen lässt, mit großen Ziffern und schlichtem Gehäuse.
+Cercate un orologio da campo leggibile a colpo d’occhio, con numeri grandi e una cassa semplice.
+
+Cherchez une montre sport en acier, étanche à 50 m au moins.
+Look for a steel sports watch, water resistant to at least 50 m.
+Busque un reloj deportivo de acero, estanco a 50 m como mínimo.
+Suchen Sie eine Sportuhr aus Stahl, wasserdicht bis mindestens 50 m.
+Cercate un orologio sportivo in acciaio, impermeabile ad almeno 50 m.
+
+style {0}, comme demandé
+{0} style, as requested
+estilo {0}, como pidió
+Stil {0}, wie gewünscht
+stile {0}, come richiesto
+
+autre style que celui demandé
+not the style you asked for
+estilo distinto del solicitado
+anderer Stil als gewünscht
+stile diverso da quello richiesto
+
+Choisir ce style
+Choose this style
+Elegir este estilo
+Diesen Stil wählen
+Scegli questo stile
+
+Style choisi : {0}
+Chosen style: {0}
+Estilo elegido: {0}
+Gewählter Stil: {0}
+Stile scelto: {0}
+
+Changer
+Change
+Cambiar
+Ändern
+Cambia
+
+Voici ce qu’il faut chercher, d’après vos réponses.
+Here is what to look for, based on your answers.
+Esto es lo que debe buscar, según sus respuestas.
+Darauf sollten Sie nach Ihren Antworten achten.
+Ecco cosa cercare, in base alle vostre risposte.
+
+Vous hésitez ? Quatre questions suffisent.
+Not sure? Four questions are enough.
+¿Duda? Bastan cuatro preguntas.
+Unsicher? Vier Fragen genügen.
+Indecisi? Bastano quattro domande.
+
+Quelle taille pour votre poignet ?
+What size suits your wrist?
+¿Qué tamaño para su muñeca?
+Welche Größe passt zu Ihrem Handgelenk?
+Che misura per il vostro polso?
+
+Lire le guide des tailles
+Read the size guide
+Leer la guía de tamaños
+Zum Größenratgeber
+Leggi la guida alle misure
+
+Vous vendez ?
+Selling a watch?
+¿Vende un reloj?
+Sie verkaufen?
+Vendete?
+
+Quelques photos suffisent pour recevoir une offre. Rien n’est engagé avant votre accord.
+A few photos are enough to get an offer. Nothing is binding until you agree.
+Bastan unas fotos para recibir una oferta. Nada le compromete hasta que acepte.
+Ein paar Fotos genügen für ein Angebot. Nichts ist verbindlich, bevor Sie zustimmen.
+Bastano poche foto per ricevere un’offerta. Nulla è vincolante prima del vostro accordo.
+
+Vous cherchez ?
+Looking for a watch?
+¿Busca un reloj?
+Sie suchen?
+Cercate?
+
+Décrivez la montre que vous avez en tête. Nous vous répondrons personnellement.
+Describe the watch you have in mind. We will reply to you personally.
+Describa el reloj que tiene en mente. Le responderemos personalmente.
+Beschreiben Sie die Uhr, die Ihnen vorschwebt. Wir antworten Ihnen persönlich.
+Descrivete l’orologio che avete in mente. Vi risponderemo personalmente.
