@@ -358,12 +358,6 @@ Todos los relojes
 Alle Uhren
 Tutti gli orologi
 
-Aucune montre en vente pour le moment. <a href="/contact">Dites-nous ce que vous cherchez</a>.
-No watches for sale right now. <a href="/contact">Tell us what you are looking for</a>.
-No hay relojes en venta por ahora. <a href="/contact">Díganos qué busca</a>.
-Zurzeit sind keine Uhren im Angebot. <a href="/contact">Sagen Sie uns, was Sie suchen</a>.
-Nessun orologio in vendita al momento. <a href="/contact">Ci dica cosa cerca</a>.
-
 Vendez-nous votre montre
 Sell us your watch
 Véndanos su reloj
@@ -1725,3 +1719,279 @@ grey NATO
 NATO gris
 graues NATO-Band
 NATO grigio
+
+Lunette tournante, index lumineux, bonne étanchéité. Elle ne craint pas le quotidien.
+Rotating bezel, luminous markers, good water resistance. Made for everyday wear.
+Bisel giratorio, índices luminosos y buena hermeticidad. Aguanta bien el día a día.
+Drehbare Lünette, leuchtende Indizes, gute Wasserdichtigkeit. Sie macht den Alltag problemlos mit.
+Lunetta girevole, indici luminosi, buona impermeabilità. Non teme l’uso quotidiano.
+
+Boîtier fin et cadran épuré. Elle se glisse sous une manche de chemise.
+Slim case and a clean dial. It slips under a shirt cuff.
+Caja fina y esfera sobria. Se desliza bajo el puño de la camisa.
+Flaches Gehäuse, schlichtes Zifferblatt. Sie passt unter jede Hemdmanschette.
+Cassa sottile e quadrante essenziale. Scivola sotto il polsino della camicia.
+
+Des compteurs pour mesurer un temps. Souvent plus épaisse, et plus chère à réviser.
+Subdials for timing. Often thicker, and more expensive to service.
+Contadores para medir tiempos. Suele ser más gruesa y más cara de revisar.
+Hilfszifferblätter zum Stoppen der Zeit. Oft dicker und teurer in der Revision.
+Contatori per misurare un tempo. Spesso più spesso, e più costoso da revisionare.
+
+De grands chiffres, lus d’un coup d’œil. Un héritage des montres militaires.
+Large numerals, read at a glance. A legacy of military watches.
+Números grandes que se leen de un vistazo. Una herencia de los relojes militares.
+Große Ziffern, auf einen Blick ablesbar. Ein Erbe der Militäruhren.
+Grandi numeri, leggibili a colpo d’occhio. Un’eredità degli orologi militari.
+
+Bracelet acier et boîtier robuste. À l’aise au bureau comme le week-end.
+Steel bracelet and a sturdy case. At home in the office and at the weekend.
+Brazalete de acero y caja robusta. Cómodo en la oficina y el fin de semana.
+Stahlband und robustes Gehäuse. Passt ins Büro und zum Wochenende.
+Bracciale in acciaio e cassa robusta. A suo agio in ufficio e nel fine settimana.
+
+Cinq styles pour se repérer
+Five styles to know
+Cinco estilos para orientarse
+Fünf Stile zur Orientierung
+Cinque stili per orientarsi
+
+Trouver le mien en quatre questions
+Find mine in four questions
+Encontrar el mío en cuatro preguntas
+Meinen Stil mit vier Fragen finden
+Trovare il mio in quattro domande
+
+Modèles 3D d’illustration. Ces montres ne sont pas à vendre.
+3D models for illustration. These watches are not for sale.
+Modelos 3D ilustrativos. Estos relojes no están a la venta.
+3D-Modelle zur Veranschaulichung. Diese Uhren stehen nicht zum Verkauf.
+Modelli 3D illustrativi. Questi orologi non sono in vendita.
+
+Aucune montre en vente pour le moment
+No watches for sale at the moment
+Ningún reloj en venta por ahora
+Zurzeit keine Uhren im Angebot
+Nessun orologio in vendita al momento
+
+Dites-nous ce que vous cherchez : un modèle, un budget, une taille. Nous vous répondrons personnellement.
+Tell us what you are looking for: a model, a budget, a size. We will reply to you personally.
+Díganos qué busca: un modelo, un presupuesto, un tamaño. Le responderemos personalmente.
+Sagen Sie uns, was Sie suchen: ein Modell, ein Budget, eine Größe. Wir antworten Ihnen persönlich.
+Ci dica che cosa cerca: un modello, un budget, una misura. Le risponderemo personalmente.
+
+Décrire ma recherche
+Describe what I want
+Describir lo que busco
+Meine Suche beschreiben
+Descrivere cosa cerco
+
+Chaque fiche précise l’état, la taille et ce qui accompagne la montre.
+Each listing states the condition, the size and what comes with the watch.
+Cada ficha indica el estado, el tamaño y lo que acompaña al reloj.
+Jede Anzeige nennt Zustand, Größe und mitgeliefertes Zubehör.
+Ogni scheda indica lo stato, la misura e ciò che accompagna l’orologio.
+
+Effacer les filtres
+Clear filters
+Borrar los filtros
+Filter zurücksetzen
+Cancellare i filtri
+
+Comment ça se passe
+How it works
+Cómo funciona
+So läuft es ab
+Come funziona
+
+Les photos utiles
+Useful photos
+Fotos útiles
+Hilfreiche Fotos
+Le foto utili
+
+Le cadran de face, à la lumière du jour
+The dial from the front, in daylight
+La esfera de frente, con luz natural
+Das Zifferblatt von vorn, bei Tageslicht
+Il quadrante di fronte, alla luce del giorno
+
+Le dos, avec les gravures lisibles
+The back, with legible engravings
+El reverso, con los grabados legibles
+Die Rückseite mit lesbaren Gravuren
+Il retro, con le incisioni leggibili
+
+La couronne et les côtés du boîtier
+The crown and the sides of the case
+La corona y los lados de la caja
+Die Krone und die Gehäuseseiten
+La corona e i lati della cassa
+
+Les défauts, de près
+Any flaws, close up
+Los defectos, de cerca
+Mängel aus der Nähe
+I difetti, da vicino
+
+Répondez à quatre questions : vous saurez quel style, quelle taille et quel mouvement chercher.
+Answer four questions to find out which style, size and movement to look for.
+Responda a cuatro preguntas y sabrá qué estilo, qué tamaño y qué movimiento buscar.
+Beantworten Sie vier Fragen und Sie wissen, welchen Stil, welche Größe und welches Werk Sie suchen sollten.
+Risponda a quattro domande: saprà quale stile, quale misura e quale movimento cercare.
+
+Plus rapide pour votre demande
+A quicker way
+Más rápido para su solicitud
+Schneller ans Ziel
+Più rapido per la sua richiesta
+
+Le formulaire de rachat accepte les photos et vous donne un lien de suivi.
+The selling form accepts photos and gives you a tracking link.
+El formulario de venta admite fotos y le da un enlace de seguimiento.
+Das Ankaufsformular nimmt Fotos an und gibt Ihnen einen Link zum Verfolgen.
+Il modulo di vendita accetta le foto e Le fornisce un link per seguire la proposta.
+
+Quatre questions, et des repères tout de suite.
+Four questions, and pointers straight away.
+Cuatro preguntas y orientación inmediata.
+Vier Fragen und sofort erste Anhaltspunkte.
+Quattro domande e indicazioni immediate.
+
+Votre code suffit pour voir notre réponse.
+Your code is all you need to see our reply.
+Su código basta para ver nuestra respuesta.
+Ihr Code genügt, um unsere Antwort zu sehen.
+Basta il codice per vedere la nostra risposta.
+
+Retour
+Back
+Atrás
+Zurück
+Indietro
+
+Continuer
+Continue
+Continuar
+Weiter
+Continua
+
+C’est un plafond, pas un objectif.
+It’s a ceiling, not a target.
+Es un tope, no un objetivo.
+Das ist eine Obergrenze, kein Ziel.
+È un tetto, non un obiettivo.
+
+La montre change selon votre réponse.
+The watch changes with your answer.
+El reloj cambia según su respuesta.
+Die Uhr ändert sich mit Ihrer Antwort.
+L’orologio cambia in base alla sua risposta.
+
+Solide et facile à porter
+Sturdy and easy to wear
+Sólido y fácil de llevar
+Robust und angenehm zu tragen
+Robusto e facile da portare
+
+Fine et discrète
+Slim and understated
+Fino y discreto
+Flach und dezent
+Sottile e discreto
+
+Faite pour être mouillée
+Made to get wet
+Hecho para mojarse
+Zum Nasswerden gemacht
+Fatto per bagnarsi
+
+Un beau calibre avant tout
+A fine movement above all
+Ante todo, un buen calibre
+Vor allem ein schönes Werk
+Prima di tutto un bel calibro
+
+Pile, mouvements du bras ou couronne : à chacun son rythme.
+Battery, arm movement or crown: to each their own rhythm.
+Pila, movimiento del brazo o corona: a cada cual su ritmo.
+Batterie, Armbewegung oder Krone: jedem sein Rhythmus.
+Pila, movimento del braccio o corona: a ciascuno il suo ritmo.
+
+Quartz : une pile de temps en temps
+Quartz: a battery now and then
+Cuarzo: una pila de vez en cuando
+Quarz: ab und zu eine Batterie
+Quarzo: una pila di tanto in tanto
+
+Elle se remonte quand vous la portez
+It winds itself as you wear it
+Se carga al llevarlo puesto
+Sie zieht sich beim Tragen auf
+Si carica mentre lo indossa
+
+Quelques tours de couronne
+A few turns of the crown
+Unas vueltas de corona
+Ein paar Umdrehungen der Krone
+Qualche giro di corona
+
+Le style d’abord
+Style comes first
+Primero, el estilo
+Der Stil zuerst
+Prima lo stile
+
+Mesurez avec un ruban ou une ficelle, juste au-dessus de l’os.
+Measure with a tape or a piece of string, just above the bone.
+Mida con una cinta o un cordel, justo por encima del hueso.
+Messen Sie mit Maßband oder Schnur, direkt über dem Knochen.
+Misuri con un metro o uno spago, appena sopra l’osso.
+
+Question {0} sur {1}
+Question {0} of {1}
+Pregunta {0} de {1}
+Frage {0} von {1}
+Domanda {0} di {1}
+
+Voici ce qu’il faut chercher, d’après vos quatre réponses.
+Here is what to look for, based on your four answers.
+Esto es lo que conviene buscar, según sus cuatro respuestas.
+Darauf sollten Sie achten, ausgehend von Ihren vier Antworten.
+Ecco che cosa cercare, in base alle sue quattro risposte.
+
+Modifier
+Change
+Cambiar
+Ändern
+Modifica
+
+Recommencer
+Start again
+Empezar de nuevo
+Von vorn beginnen
+Ricomincia
+
+Étape {0} sur 3
+Step {0} of 3
+Paso {0} de 3
+Schritt {0} von 3
+Passo {0} di 3
+
+Quelle montre ?
+Which watch?
+¿Qué reloj?
+Welche Uhr?
+Quale orologio?
+
+Dans quel état ?
+What condition is it in?
+¿En qué estado está?
+In welchem Zustand?
+In che stato è?
+
+Où vous répondre ?
+Where can we reply?
+¿Dónde le respondemos?
+Wohin dürfen wir antworten?
+Dove possiamo risponderle?
