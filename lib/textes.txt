@@ -268,53 +268,17 @@ Ejemplo
 Beispiel
 Esempio
 
-Le verre
-The crystal
-El cristal
-Das Glas
-Il vetro
-
-Saphir, minéral ou plexiglas : chacun vieillit à sa façon. Un plexi rayé se polit, un saphir ébréché se remplace.
-Sapphire, mineral or acrylic: each ages in its own way. Scratched acrylic can be polished, chipped sapphire has to be replaced.
-Zafiro, mineral o plexiglás: cada uno envejece a su manera. Un plexi rayado se pule, un zafiro astillado se sustituye.
-Saphir, Mineral oder Plexiglas: Jedes altert auf seine Art. Zerkratztes Plexiglas lässt sich polieren, angeschlagenes Saphirglas muss ersetzt werden.
-Zaffiro, minerale o plexiglas: ognuno invecchia a modo suo. Un plexi graffiato si lucida, uno zaffiro scheggiato si sostituisce.
-
 Le cadran et les aiguilles
 The dial and hands
 La esfera y las agujas
 Zifferblatt und Zeiger
 Il quadrante e le lancette
 
-Sur une montre ancienne, l’essentiel de la valeur est là. Un cadran repeint ou des aiguilles changées pèsent sur le prix.
-On a vintage watch, most of the value is here. A repainted dial or replaced hands weigh on the price.
-En un reloj antiguo, la mayor parte del valor está aquí. Una esfera repintada o unas agujas cambiadas afectan al precio.
-Bei einer alten Uhr steckt hier der größte Teil des Werts. Ein übermaltes Zifferblatt oder getauschte Zeiger drücken den Preis.
-In un orologio d’epoca gran parte del valore è qui. Un quadrante ridipinto o lancette sostituite incidono sul prezzo.
-
-Le fond
-The case back
-El fondo
-Der Gehäuseboden
-Il fondello
-
-On y lit souvent la référence et le numéro de série. Ils doivent correspondre au modèle, et aux papiers s’il y en a.
-It often carries the reference and serial number. They should match the model, and the papers if there are any.
-Ahí suelen leerse la referencia y el número de serie. Deben coincidir con el modelo, y con los papeles si los hay.
-Hier stehen oft Referenz und Seriennummer. Sie müssen zum Modell passen, und zu den Papieren, falls vorhanden.
-Vi si leggono spesso la referenza e il numero di serie. Devono corrispondere al modello, e ai documenti se ci sono.
-
 Le mouvement
 The movement
 El movimiento
 Das Uhrwerk
 Il movimento
-
-Ponts, rouages, balancier. La date de la dernière révision compte autant que l’état du boîtier.
-Bridges, gears, balance wheel. The date of the last service matters as much as the condition of the case.
-Puentes, engranajes, volante. La fecha de la última revisión importa tanto como el estado de la caja.
-Brücken, Räderwerk, Unruh. Das Datum der letzten Revision zählt so viel wie der Zustand des Gehäuses.
-Ponti, ruotismi, bilanciere. La data dell’ultima revisione conta quanto lo stato della cassa.
 
 Montres d’occasion à vendre, rachat de votre montre sur photos et aide pour choisir.
 Pre-owned watches for sale, offers for your watch from photos, and help choosing.
@@ -2493,3 +2457,63 @@ Required field
 Campo obligatorio
 Pflichtfeld
 Campo obbligatorio
+
+Le verre et le cadran
+The crystal and the dial
+El cristal y la esfera
+Glas und Zifferblatt
+Il vetro e il quadrante
+
+Un verre rayé se polit ou se remplace. Un cadran repeint ou des aiguilles changées pèsent bien plus sur le prix.
+A scratched crystal can be polished or replaced. A repainted dial or replaced hands affect the price far more.
+Un cristal rayado se pule o se sustituye. Una esfera repintada o unas agujas cambiadas pesan mucho más en el precio.
+Ein zerkratztes Glas lässt sich polieren oder ersetzen. Ein neu lackiertes Zifferblatt oder getauschte Zeiger wirken sich viel stärker auf den Preis aus.
+Un vetro graffiato si lucida o si sostituisce. Un quadrante ridipinto o lancette cambiate pesano molto di più sul prezzo.
+
+Le fond et le mouvement
+The case back and the movement
+El fondo y el movimiento
+Gehäuseboden und Werk
+Il fondello e il movimento
+
+Le numéro de série doit correspondre au modèle. La date de la dernière révision compte autant que l’état du boîtier.
+The serial number must match the model. The date of the last service matters as much as the condition of the case.
+El número de serie debe coincidir con el modelo. La fecha de la última revisión importa tanto como el estado de la caja.
+Die Seriennummer muss zum Modell passen. Das Datum der letzten Revision zählt genauso viel wie der Zustand des Gehäuses.
+Il numero di serie deve corrispondere al modello. La data dell’ultima revisione conta quanto lo stato della cassa.
+
+Passer l’animation
+Skip the animation
+Saltar la animación
+Animation überspringen
+Salta l’animazione
+
+Contrôle visuel
+Visual inspection
+Control visual
+Sichtprüfung
+Controllo visivo
+
+Précision mesurée
+Accuracy measured
+Precisión medida
+Gang gemessen
+Precisione misurata
+
+Envoi suivi et assuré
+Tracked, insured delivery
+Envío seguido y asegurado
+Versicherter Versand
+Spedizione assicurata
+
+Un seul interlocuteur
+One point of contact
+Un único contacto
+Eine Kontaktperson
+Un solo referente
+
+Trouver ma montre
+Find my watch
+Encontrar mi reloj
+Meine Uhr finden
+Trova il mio orologio
