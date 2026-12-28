@@ -1,0 +1,15 @@
+{
+  // Réglages Cloudflare. L'adresse du site est dans "routes".
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "site",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "voctra.net", "custom_domain": true }],
+  "assets": { "directory": "./public", "html_handling": "none", "not_found_handling": "none" },
+  "durable_objects": { "bindings": [{ "name": "BOUTIQUE", "class_name": "Boutique" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Boutique"] }],
+  "observability": { "enabled": true }
+}
