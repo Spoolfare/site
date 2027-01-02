@@ -22,7 +22,7 @@ export class Boutique extends DurableObject {
     const sql = ctx.storage.sql, all = (s, ...p) => sql.exec(s, ...p).toArray();
     const base = { exec: s => { sql.exec(s); }, all, get: (s, ...p) => all(s, ...p)[0], run: (s, ...p) => { all(s, ...p); return { lastInsertRowid: all('SELECT last_insert_rowid() id')[0].id }; } };
     sql.exec('CREATE TABLE IF NOT EXISTS fichiers (nom TEXT NOT NULL, n INTEGER NOT NULL, octets BLOB NOT NULL, PRIMARY KEY (nom, n))');
-    chargerTextes(textes); configurer({ code: env.CODE_INSTALLATION || '' });
+    chargerTextes(textes); configurer({ code: env.CODE_INSTALLATION || '', envois: env.ESSAI ? 40 : 0 });
     brancher(base, {
       ecrire(nom, b) { for (let i = 0; i * PART < b.length; i++) sql.exec('INSERT INTO fichiers VALUES (?,?,?)', nom, i, new Uint8Array(b.subarray(i * PART, (i + 1) * PART))); },
       lire(nom) { const l = all('SELECT octets FROM fichiers WHERE nom=? ORDER BY n', nom); return l.length ? Buffer.concat(l.map(x => Buffer.from(x.octets))) : null; },
