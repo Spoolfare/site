@@ -280,11 +280,11 @@ El movimiento
 Das Uhrwerk
 Il movimento
 
-Montres d’occasion à vendre, rachat de votre montre sur photos et aide pour choisir.
-Pre-owned watches for sale, offers for your watch from photos, and help choosing.
-Relojes de segunda mano en venta, compra de su reloj a partir de fotos y ayuda para elegir.
-Gebrauchte Uhren zum Kauf, Ankauf Ihrer Uhr anhand von Fotos und Hilfe bei der Auswahl.
-Orologi di seconda mano in vendita, acquisto del suo orologio tramite foto e aiuto nella scelta.
+Montres d’occasion à vendre, rachat sur photos, révision et entretien, aide pour choisir.
+Pre-owned watches for sale, offers from photos, servicing and repairs, and help choosing.
+Relojes de segunda mano en venta, compra a partir de fotos, revisión y mantenimiento, y ayuda para elegir.
+Gebrauchte Uhren zum Kauf, Ankauf anhand von Fotos, Revision und Pflege sowie Hilfe bei der Auswahl.
+Orologi di seconda mano in vendita, acquisto tramite foto, revisione e manutenzione, aiuto nella scelta.
 
 Votre prochaine montre a déjà vécu.
 Your next watch has already lived.
@@ -292,11 +292,11 @@ Su próximo reloj ya ha vivido.
 Ihre nächste Uhr hat schon gelebt.
 Il suo prossimo orologio ha già vissuto.
 
-Achat, vente et conseil en montres d’occasion.
-Buying, selling and advice on pre-owned watches.
-Compra, venta y asesoramiento en relojes de segunda mano.
-Ankauf, Verkauf und Beratung rund um gebrauchte Uhren.
-Acquisto, vendita e consigli su orologi di seconda mano.
+Montres d’occasion : achat, vente, révision et conseil.
+Pre-owned watches: buying, selling, servicing and advice.
+Relojes de segunda mano: compra, venta, revisión y consejos.
+Gebrauchte Uhren: Ankauf, Verkauf, Revision und Beratung.
+Orologi di seconda mano: acquisto, vendita, revisione e consigli.
 
 Voir les montres
 View watches
@@ -1996,11 +1996,11 @@ Una sola persona se ocupa de su reloj
 Eine Person kümmert sich um Ihre Uhr
 Una sola persona si occupa del vostro orologio
 
-Voctra achète, contrôle et vend des montres d’occasion. La même personne répond à vos messages, examine chaque montre et prépare son envoi.
-Voctra buys, checks and sells pre-owned watches. The same person answers your messages, examines each watch and prepares it for shipping.
-Voctra compra, revisa y vende relojes de segunda mano. La misma persona responde a sus mensajes, examina cada reloj y prepara su envío.
-Voctra kauft, prüft und verkauft gebrauchte Uhren. Dieselbe Person beantwortet Ihre Nachrichten, untersucht jede Uhr und bereitet den Versand vor.
-Voctra acquista, controlla e vende orologi usati. La stessa persona risponde ai vostri messaggi, esamina ogni orologio e ne prepara la spedizione.
+Voctra achète, contrôle, révise et vend des montres d’occasion. La même personne répond à vos messages, examine chaque montre et prépare son envoi.
+Voctra buys, checks, services and sells pre-owned watches. The same person answers your messages, examines each watch and prepares it for shipping.
+Voctra compra, controla, revisa y vende relojes de segunda mano. La misma persona responde a sus mensajes, examina cada reloj y prepara su envío.
+Voctra kauft, prüft, überholt und verkauft gebrauchte Uhren. Dieselbe Person beantwortet Ihre Nachrichten, untersucht jede Uhr und bereitet den Versand vor.
+Voctra acquista, controlla, revisiona e vende orologi usati. La stessa persona risponde ai vostri messaggi, esamina ogni orologio e ne prepara la spedizione.
 
 Deux contrôles avant chaque mise en vente
 Two checks before every sale
@@ -2020,11 +2020,11 @@ Due controlli prima di ogni messa in vendita
 <strong>Messung der Ganggenauigkeit</strong>Wir halten fest, wie viele Sekunden die Uhr pro Tag vor- oder nachgeht. Fragen Sie uns vor dem Kauf nach dem Ergebnis.
 <strong>Misura della precisione</strong>Rileviamo quanti secondi l’orologio guadagna o perde al giorno. Chiedeteci il risultato prima di acquistare.
 
-<strong>Ce qui reste à prévoir</strong>Ces contrôles ne remplacent ni une révision par un horloger, ni un test d’étanchéité. Si la fiche n’en parle pas, considérez qu’ils restent à faire.
-<strong>What is not included</strong>These checks replace neither a service by a watchmaker nor a water resistance test. If the listing does not mention them, assume they still need to be done.
-<strong>Lo que queda por hacer</strong>Estos controles no sustituyen una revisión por un relojero ni una prueba de estanqueidad. Si la ficha no los menciona, considere que están pendientes.
-<strong>Was noch offen bleibt</strong>Diese Prüfungen ersetzen weder eine Revision beim Uhrmacher noch einen Wasserdichtigkeitstest. Steht dazu nichts in der Beschreibung, gehen Sie davon aus, dass beides noch aussteht.
-<strong>Cosa resta da prevedere</strong>Questi controlli non sostituiscono né una revisione da un orologiaio né un test di impermeabilità. Se la scheda non ne parla, considerateli ancora da fare.
+<strong>Ce qui reste à prévoir</strong>Ces contrôles ne remplacent ni une révision, ni un test d’étanchéité. Si la fiche n’en parle pas, demandez-nous un devis : <a href="/revision">nous faisons les deux</a>.
+<strong>What is not included</strong>These checks replace neither a service nor a water resistance test. If the listing does not mention them, ask us for a quote: <a href="/revision">we do both</a>.
+<strong>Lo que queda por hacer</strong>Estos controles no sustituyen una revisión ni una prueba de estanqueidad. Si la ficha no los menciona, pídanos un presupuesto: <a href="/revision">hacemos ambas cosas</a>.
+<strong>Was noch offen bleibt</strong>Diese Prüfungen ersetzen weder eine Revision noch einen Wasserdichtigkeitstest. Steht dazu nichts in der Beschreibung, fragen Sie uns nach einem Kostenvoranschlag: <a href="/revision">Wir machen beides</a>.
+<strong>Cosa resta da prevedere</strong>Questi controlli non sostituiscono né una revisione né un test di impermeabilità. Se la scheda non ne parla, chiedeteci un preventivo: <a href="/revision">facciamo entrambi</a>.
 
 Jusqu’à votre poignet
 All the way to your wrist
@@ -2583,3 +2583,315 @@ Describe the watch you have in mind. We will reply to you personally.
 Describa el reloj que tiene en mente. Le responderemos personalmente.
 Beschreiben Sie die Uhr, die Ihnen vorschwebt. Wir antworten Ihnen persönlich.
 Descrivete l’orologio che avete in mente. Vi risponderemo personalmente.
+
+Révision
+Servicing
+Revisión
+Revision
+Revisione
+
+Révision et entretien
+Servicing and care
+Revisión y mantenimiento
+Revision und Pflege
+Revisione e manutenzione
+
+Révision et entretien de montres
+Watch servicing and care
+Revisión y mantenimiento de relojes
+Revision und Pflege von Uhren
+Revisione e manutenzione di orologi
+
+Révision de montres mécaniques et à quartz, changement de pile, étanchéité, polissage, verre et bracelet. Sur devis, par envoi postal.
+Servicing of mechanical and quartz watches, battery replacement, water resistance, polishing, crystal and bracelet. By quote, by post.
+Revisión de relojes mecánicos y de cuarzo, cambio de pila, estanqueidad, pulido, cristal y correa. Con presupuesto, por envío postal.
+Revision von mechanischen Uhren und Quarzuhren, Batteriewechsel, Wasserdichtigkeit, Politur, Glas und Band. Mit Kostenvoranschlag, per Postversand.
+Revisione di orologi meccanici e al quarzo, cambio pila, impermeabilità, lucidatura, vetro e cinturino. Su preventivo, tramite spedizione.
+
+De la pile à la révision complète. Vous connaissez le prix avant tout travail.
+From a battery to a full service. You know the price before any work starts.
+De la pila a la revisión completa. Conoce el precio antes de cualquier trabajo.
+Von der Batterie bis zur kompletten Revision. Sie kennen den Preis, bevor wir anfangen.
+Dalla pila alla revisione completa. Conoscete il prezzo prima di qualsiasi lavoro.
+
+Ce que nous faisons
+What we do
+Lo que hacemos
+Was wir machen
+Cosa facciamo
+
+Révision complète
+Full service
+Revisión completa
+Komplette Revision
+Revisione completa
+
+Mécanique ou quartz
+Mechanical or quartz
+Mecánico o de cuarzo
+Mechanisch oder Quarz
+Meccanico o al quarzo
+
+Le mouvement est démonté, nettoyé, huilé puis réglé. Montres automatiques, à remontage manuel et à quartz.
+The movement is taken apart, cleaned, oiled and then adjusted. Automatic, hand-wound and quartz watches.
+El movimiento se desmonta, se limpia, se lubrica y se ajusta. Relojes automáticos, de cuerda manual y de cuarzo.
+Das Werk wird zerlegt, gereinigt, geölt und eingestellt. Automatik-, Handaufzugs- und Quarzuhren.
+Il movimento viene smontato, pulito, lubrificato e poi regolato. Orologi automatici, a carica manuale e al quarzo.
+
+Changement de pile
+Battery replacement
+Cambio de pila
+Batteriewechsel
+Cambio della pila
+
+La montre à quartz s’est arrêtée
+The quartz watch has stopped
+El reloj de cuarzo se ha parado
+Die Quarzuhr ist stehen geblieben
+L’orologio al quarzo si è fermato
+
+Nous remplaçons la pile de votre montre à quartz et vérifions qu’elle repart à l’heure.
+We replace the battery in your quartz watch and check that it runs on time again.
+Cambiamos la pila de su reloj de cuarzo y comprobamos que vuelve a marcar bien la hora.
+Wir ersetzen die Batterie Ihrer Quarzuhr und prüfen, ob sie wieder richtig läuft.
+Sostituiamo la pila del vostro orologio al quarzo e verifichiamo che riparta con l’ora giusta.
+
+Réglage de la précision
+Accuracy adjustment
+Ajuste de la precisión
+Einstellung der Ganggenauigkeit
+Regolazione della precisione
+
+Elle avance ou elle retarde
+It gains or loses time
+Adelanta o atrasa
+Sie geht vor oder nach
+Va avanti o resta indietro
+
+Nous mesurons les secondes prises ou perdues chaque jour, puis nous réglons le mouvement mécanique.
+We measure the seconds gained or lost each day, then adjust the mechanical movement.
+Medimos los segundos que adelanta o atrasa al día y ajustamos el movimiento mecánico.
+Wir messen, wie viele Sekunden die Uhr pro Tag vor- oder nachgeht, und stellen dann das mechanische Werk ein.
+Misuriamo i secondi guadagnati o persi ogni giorno, poi regoliamo il movimento meccanico.
+
+Joints et étanchéité
+Gaskets and water resistance
+Juntas y estanqueidad
+Dichtungen und Wasserdichtigkeit
+Guarnizioni e impermeabilità
+
+Avant la baignade, ou après de la buée
+Before swimming, or after fogging
+Antes del baño o si se ha empañado
+Vor dem Baden oder wenn das Glas beschlägt
+Prima del bagno o in caso di condensa
+
+Les joints sont remplacés, puis l’étanchéité est contrôlée avec un appareil de test.
+The gaskets are replaced, then water resistance is checked with a testing device.
+Se cambian las juntas y después se comprueba la estanqueidad con un aparato de prueba.
+Die Dichtungen werden ersetzt, danach wird die Wasserdichtigkeit mit einem Prüfgerät kontrolliert.
+Le guarnizioni vengono sostituite, poi l’impermeabilità viene controllata con un apparecchio di prova.
+
+Polissage et verre
+Polishing and crystal
+Pulido y cristal
+Politur und Glas
+Lucidatura e vetro
+
+Rayures, verre abîmé ou cassé
+Scratches, damaged or broken crystal
+Arañazos, cristal dañado o roto
+Kratzer, beschädigtes oder gebrochenes Glas
+Graffi, vetro rovinato o rotto
+
+Boîtier et bracelet polis, verre poli ou remplacé. Polir enlève un peu de métal : nous en parlons avant.
+Case and bracelet polished, crystal polished or replaced. Polishing removes a little metal, so we discuss it first.
+Caja y brazalete pulidos, cristal pulido o sustituido. Pulir quita algo de metal: lo hablamos antes.
+Gehäuse und Band werden poliert, das Glas poliert oder ersetzt. Beim Polieren geht etwas Metall verloren: Wir sprechen vorher darüber.
+Cassa e bracciale lucidati, vetro lucidato o sostituito. La lucidatura toglie un po’ di metallo: ne parliamo prima.
+
+À changer, raccourcir ou réparer
+To replace, shorten or repair
+Para cambiar, acortar o reparar
+Wechseln, kürzen oder reparieren
+Da cambiare, accorciare o riparare
+
+Nous changeons le bracelet, le mettons à votre taille ou remplaçons une barrette.
+We change the bracelet, adjust it to your size or replace a spring bar.
+Cambiamos la correa, la ajustamos a su medida o sustituimos un pasador.
+Wir wechseln das Band, passen es an Ihr Handgelenk an oder ersetzen einen Federsteg.
+Cambiamo il cinturino, lo adattiamo alla vostra misura o sostituiamo un’ansetta a molla.
+
+Décrivez le problème, nous vous dirons
+Describe the problem and we will tell you
+Describa el problema y se lo diremos
+Beschreiben Sie das Problem, wir sagen es Ihnen
+Descrivete il problema, ve lo diremo noi
+
+Nous révisons aussi votre montre
+We also service your watch
+También revisamos su reloj
+Wir überholen auch Ihre Uhr
+Revisioniamo anche il vostro orologio
+
+<strong>Révision complète</strong>Mouvement démonté, nettoyé, huilé et réglé, mécanique ou quartz.
+<strong>Full service</strong>Movement taken apart, cleaned, oiled and adjusted, mechanical or quartz.
+<strong>Revisión completa</strong>Movimiento desmontado, limpiado, lubricado y ajustado, mecánico o de cuarzo.
+<strong>Komplette Revision</strong>Werk zerlegt, gereinigt, geölt und eingestellt, mechanisch oder Quarz.
+<strong>Revisione completa</strong>Movimento smontato, pulito, lubrificato e regolato, meccanico o al quarzo.
+
+<strong>Changement de pile</strong>Pour les montres à quartz arrêtées.
+<strong>Battery replacement</strong>For quartz watches that have stopped.
+<strong>Cambio de pila</strong>Para relojes de cuarzo parados.
+<strong>Batteriewechsel</strong>Für stehen gebliebene Quarzuhren.
+<strong>Cambio della pila</strong>Per gli orologi al quarzo fermi.
+
+<strong>Étanchéité, polissage, verre, bracelet</strong>L’entretien courant, sur devis.
+<strong>Water resistance, polishing, crystal, bracelet</strong>Everyday care, by quote.
+<strong>Estanqueidad, pulido, cristal, correa</strong>El mantenimiento habitual, con presupuesto.
+<strong>Wasserdichtigkeit, Politur, Glas, Band</strong>Die laufende Pflege, mit Kostenvoranschlag.
+<strong>Impermeabilità, lucidatura, vetro, cinturino</strong>La manutenzione ordinaria, su preventivo.
+
+Faire réviser ma montre
+Have my watch serviced
+Revisar mi reloj
+Meine Uhr überholen lassen
+Far revisionare il mio orologio
+
+Révision, pile, étanchéité, polissage : décrivez le besoin, recevez un devis.
+Service, battery, water resistance, polishing: describe what you need and get a quote.
+Revisión, pila, estanqueidad, pulido: describa lo que necesita y reciba un presupuesto.
+Revision, Batterie, Wasserdichtigkeit, Politur: Beschreiben Sie Ihren Wunsch und erhalten Sie einen Kostenvoranschlag.
+Revisione, pila, impermeabilità, lucidatura: descrivete di cosa avete bisogno e ricevete un preventivo.
+
+Quand faire réviser une montre ?
+When does a watch need servicing?
+¿Cuándo revisar un reloj?
+Wann braucht eine Uhr eine Revision?
+Quando far revisionare un orologio?
+
+Elle s’arrête alors qu’elle est portée ou remontée
+It stops even though it is worn or wound
+Se para aunque lo lleve o le dé cuerda
+Sie bleibt stehen, obwohl sie getragen oder aufgezogen wird
+Si ferma anche se è indossato o caricato
+
+Elle prend ou perd de plus en plus de temps
+It gains or loses more and more time
+Adelanta o atrasa cada vez más
+Sie geht immer stärker vor oder nach
+Guadagna o perde sempre più tempo
+
+La couronne force, ou le remontage accroche
+The crown is stiff, or winding catches
+La corona va dura o la cuerda se engancha
+Die Krone geht schwer, oder der Aufzug hakt
+La corona è dura o la carica si inceppa
+
+Une pile neuve ne la fait pas repartir
+A new battery does not get it going
+Una pila nueva no lo pone en marcha
+Auch mit neuer Batterie läuft sie nicht
+Una pila nuova non lo fa ripartire
+
+De la buée apparaît sous le verre
+Fog appears under the crystal
+Aparece vaho bajo el cristal
+Das Glas beschlägt von innen
+Compare della condensa sotto il vetro
+
+La dernière révision est inconnue
+The last service date is unknown
+No se sabe cuándo fue la última revisión
+Die letzte Revision ist unbekannt
+Non si sa quando è stata fatta l’ultima revisione
+
+De la buée ou de l’eau sous le verre ? N’attendez pas : la rouille s’installe vite.
+Fog or water under the crystal? Don’t wait: rust sets in quickly.
+¿Vaho o agua bajo el cristal? No espere: el óxido aparece pronto.
+Feuchtigkeit oder Wasser unter dem Glas? Warten Sie nicht: Rost bildet sich schnell.
+Condensa o acqua sotto il vetro? Non aspettate: la ruggine si forma in fretta.
+
+Demander un devis
+Ask for a quote
+Pedir un presupuesto
+Kostenvoranschlag anfragen
+Chiedere un preventivo
+
+Demander mon devis
+Get my quote
+Pedir mi presupuesto
+Kostenvoranschlag anfordern
+Richiedi il mio preventivo
+
+De quoi votre montre a-t-elle besoin ?
+What does your watch need?
+¿Qué necesita su reloj?
+Was braucht Ihre Uhr?
+Di cosa ha bisogno il vostro orologio?
+
+Service
+Service
+Servicio
+Leistung
+Servizio
+
+Modèle ou référence
+Model or reference
+Modelo o referencia
+Modell oder Referenz
+Modello o referenza
+
+Que se passe-t-il ?
+What is the problem?
+¿Qué le pasa?
+Was ist das Problem?
+Qual è il problema?
+
+Panne, rayures, date de la dernière révision : tout ce que vous savez.
+Fault, scratches, date of the last service: anything you know.
+Avería, arañazos, fecha de la última revisión: todo lo que sepa.
+Defekt, Kratzer, Datum der letzten Revision: alles, was Sie wissen.
+Guasto, graffi, data dell’ultima revisione: tutto ciò che sapete.
+
+Jusqu’à 4 : cadran, dos, et ce qui ne va pas. Elles sont réduites avant l’envoi.
+Up to 4: dial, case back, and what is wrong. They are resized before sending.
+Hasta 4: esfera, fondo y lo que falla. Se reducen antes del envío.
+Bis zu 4: Zifferblatt, Rückseite und das Problem. Sie werden vor dem Senden verkleinert.
+Fino a 4: quadrante, fondello e ciò che non va. Vengono ridotte prima dell’invio.
+
+<strong>Vous décrivez la montre</strong>Le service voulu, le modèle, et des photos si vous en avez.
+<strong>You describe the watch</strong>The service you want, the model, and photos if you have any.
+<strong>Describe el reloj</strong>El servicio que desea, el modelo y fotos, si las tiene.
+<strong>Sie beschreiben die Uhr</strong>Die gewünschte Leistung, das Modell und Fotos, falls vorhanden.
+<strong>Descrivete l’orologio</strong>Il servizio desiderato, il modello e delle foto, se ne avete.
+
+<strong>Vous recevez un devis</strong>Aucun travail ne commence sans votre accord.
+<strong>You receive a quote</strong>No work starts without your agreement.
+<strong>Recibe un presupuesto</strong>Ningún trabajo empieza sin su acuerdo.
+<strong>Sie erhalten einen Kostenvoranschlag</strong>Ohne Ihre Zustimmung beginnen wir nicht.
+<strong>Ricevete un preventivo</strong>Nessun lavoro inizia senza il vostro consenso.
+
+<strong>Vous nous l’envoyez</strong>Nous vous donnons l’adresse après votre accord. Choisissez un envoi suivi et assuré.
+<strong>You send it to us</strong>We give you the address once you agree. Choose tracked and insured shipping.
+<strong>Nos lo envía</strong>Le damos la dirección tras su acuerdo. Elija un envío con seguimiento y asegurado.
+<strong>Sie schicken sie uns</strong>Die Adresse erhalten Sie nach Ihrer Zustimmung. Wählen Sie einen versicherten Versand mit Sendungsverfolgung.
+<strong>Ce lo spedite</strong>Vi diamo l’indirizzo dopo il vostro consenso. Scegliete una spedizione tracciata e assicurata.
+
+<strong>Nous vous la renvoyons</strong>En envoi suivi et assuré, en France et dans l’Union européenne.
+<strong>We send it back</strong>Tracked and insured, in France and across the European Union.
+<strong>Se lo devolvemos</strong>Con envío asegurado y con seguimiento, en Francia y en la Unión Europea.
+<strong>Wir schicken sie zurück</strong>Versichert und mit Sendungsverfolgung, in Frankreich und der Europäischen Union.
+<strong>Ve lo rispediamo</strong>Con spedizione tracciata e assicurata, in Francia e nell’Unione europea.
+
+Choisissez un service.
+Choose a service.
+Elija un servicio.
+Wählen Sie eine Leistung.
+Scegliete un servizio.
+
+Indiquez la marque de la montre.
+Enter the brand of the watch.
+Indique la marca del reloj.
+Geben Sie die Marke der Uhr an.
+Indicate la marca dell’orologio.
